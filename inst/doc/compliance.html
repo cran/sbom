@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>From gaps to sign-off</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+}
+pre.numberSource { margin-left: 3em; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+</style>
+</head>
+
+<body>
+
+
+<header id="title-block-header">
+<h1 class="title">From gaps to sign-off</h1>
+
+</header>
+
+
+<style>
+.sb-fig{display:block;margin:1.75rem auto !important;max-width:100%;height:auto;border:0 !important;padding:0 !important;background:none !important;border-radius:0 !important}
+.sb-dark{display:none}
+[data-bs-theme=dark] .sb-light{display:none}
+[data-bs-theme=dark] .sb-dark{display:block}
+</style>
+<p>No SBOM tool can find everything. An in-house package has no public supplier, a license of <code>file LICENSE</code> has no SPDX name, and a folder outside git has no version. When <code>{sbom}</code> cannot find a value, it records an issue that names the component and the missing field. <code>sbom_issues()</code> lists the issues, and <code>write_sbom()</code> writes them into the file. This guide takes a small study from its first draft, gaps and all, to a document a reviewer can sign, then adds security advisories.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(sbom)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>ts <span class="ot">&lt;-</span> <span class="fu">as.POSIXct</span>(<span class="st">&quot;2026-01-01&quot;</span>, <span class="at">tz =</span> <span class="st">&quot;UTC&quot;</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>study <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;study&quot;</span>, <span class="at">copy =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">list.files</span>(study)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;analysis.R&quot; &quot;renv.lock&quot;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="fu">readLines</span>(<span class="fu">file.path</span>(study, <span class="st">&quot;renv.lock&quot;</span>)))</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; {</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   &quot;R&quot;: {&quot;Version&quot;: &quot;4.5.1&quot;,</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;         &quot;Repositories&quot;: [{&quot;Name&quot;: &quot;CRAN&quot;, &quot;URL&quot;: &quot;https://cloud.r-project.org&quot;}]},</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   &quot;Packages&quot;: {</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     &quot;holeypkg&quot;: {&quot;Package&quot;: &quot;holeypkg&quot;, &quot;Version&quot;: &quot;1.0.0&quot;, &quot;Source&quot;: &quot;Repository&quot;,</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;       &quot;Repository&quot;: &quot;CRAN&quot;, &quot;License&quot;: &quot;MIT + file LICENSE&quot;,</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;       &quot;Maintainer&quot;: &quot;Ann Example &lt;ann@example.org&gt;&quot;},</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     &quot;inhouse&quot;: {&quot;Package&quot;: &quot;inhouse&quot;, &quot;Version&quot;: &quot;0.3.0&quot;, &quot;Source&quot;: &quot;Local&quot;,</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;       &quot;License&quot;: &quot;file LICENSE&quot;, &quot;Maintainer&quot;: &quot;Stats Team &lt;stats@example.com&gt;&quot;,</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;       &quot;Imports&quot;: [&quot;holeypkg&quot;]}</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   }</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; }</span></span></code></pre></div>
+</div>
+<p>The study is one of the examples that come with <code>{sbom}</code>, copied into a temporary folder so that this guide can add files to it. Its script calls <code>library(inhouse)</code>. Both packages are made up: <code>{holeypkg}</code> plays a CRAN package, <code>{inhouse}</code> a package your team built.</p>
+<h2 id="review-the-gaps">Review the gaps</h2>
+<p>Build the SBOM and list its issues:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">sbom</span>(study, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">sbom_issues</span>(x)[, <span class="fu">c</span>(<span class="st">&quot;ref&quot;</span>, <span class="st">&quot;severity&quot;</span>, <span class="st">&quot;code&quot;</span>, <span class="st">&quot;message&quot;</span>)])</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 6%">
+<col style="width: 12%">
+<col style="width: 71%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">ref</th>
+<th style="text-align: left;">severity</th>
+<th style="text-align: left;">code</th>
+<th style="text-align: left;">message</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">project/study</td>
+<td style="text-align: left;">warning</td>
+<td style="text-align: left;">version-missing</td>
+<td style="text-align: left;">The project folder study is not a git repository, so it has no version.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">local/inhouse</td>
+<td style="text-align: left;">warning</td>
+<td style="text-align: left;">license-no-spdx</td>
+<td style="text-align: left;">The license of inhouse 0.3.0, file LICENSE, has no SPDX expression, so it is recorded as NOASSERTION.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">local/inhouse</td>
+<td style="text-align: left;">warning</td>
+<td style="text-align: left;">supplier-unknown</td>
+<td style="text-align: left;">inhouse 0.3.0 was installed from a local source, so it has no supplier on record.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">project/study</td>
+<td style="text-align: left;">info</td>
+<td style="text-align: left;">no-sbom-author</td>
+<td style="text-align: left;">No author or organization was given for this SBOM, so only the tool that made it is recorded.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">project/study</td>
+<td style="text-align: left;">info</td>
+<td style="text-align: left;">drift-not-checked</td>
+<td style="text-align: left;">No project library was found, so the installed packages were not compared with renv.lock.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Warnings are gaps in the record; info is context, such as what was not compared. The same sentences go into the file: <code>sbom:note</code> properties in CycloneDX, the document comment in SPDX 2.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>cdx <span class="ot">&lt;-</span> <span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;study.cdx.json&quot;</span>)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">write_sbom</span>(x, cdx)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>jsonlite<span class="sc">::</span><span class="fu">fromJSON</span>(cdx)<span class="sc">$</span>metadata<span class="sc">$</span>properties<span class="sc">$</span>value</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;Checksums are only those of files sbom read itself, and a component without one has none on record.&quot;  </span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [2] &quot;Download locations are not recorded, since sbom did not look up any package repository.&quot;              </span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [3] &quot;No advisory data was on hand for this file, so it lists no advisories.&quot;                               </span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [4] &quot;The project folder study is not a git repository, so it has no version.&quot;                              </span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [5] &quot;The license of inhouse 0.3.0, file LICENSE, has no SPDX expression, so it is recorded as NOASSERTION.&quot;</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [6] &quot;inhouse 0.3.0 was installed from a local source, so it has no supplier on record.&quot;                    </span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [7] &quot;No author or organization was given for this SBOM, so only the tool that made it is recorded.&quot;        </span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [8] &quot;No project library was found, so the installed packages were not compared with renv.lock.&quot;</span></span></code></pre></div>
+</div>
+<p>The NTIA minimum elements make the gaps concrete:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">validate_sbom</span>(x)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; &lt;sbom&gt; object: FAIL</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Profile: ntia-2021.</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ── Errors ──</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ✖ ntia-identifier: 3 findings</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   • R 4.5.1 has no purl, CPE or SWID identifier. (component R)</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   • inhouse 0.3.0 has no purl, CPE or SWID identifier. (component</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     local/inhouse)</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   • study has no purl, CPE or SWID identifier. (component project/study)</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   ℹ Give each component a purl, CPE or SWID tag id; if sbom made this SBOM,</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     assert a purl it cannot find with an override of purl.</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ✖ ntia-supplier: 2 findings</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   • R 4.5.1 has no supplier. (component R)</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   • study has no supplier. (component project/study)</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   ℹ State each component&#39;s supplier; if sbom made this SBOM, assert the ones it</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     cannot find with an override of supplier_name.</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ✖ study has no version. (component project/study)</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   ℹ State each component&#39;s version; if sbom made this SBOM, assert the ones it</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     cannot find with an override of version.</span></span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ── Warnings ──</span></span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ! The document names only a tool (sbom) as its author; NTIA asks for the person</span></span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   or organization that made the SBOM data. (metadata$tool_version)</span></span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   ℹ Name the person or organization that made the SBOM data as its author; if</span></span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     sbom made this SBOM, give its author or organization argument.</span></span></code></pre></div>
+</div>
+<h2 id="answer-with-overrides">Answer with overrides</h2>
+<p>No file in the study holds the answers to the three warnings. Legal knows the license of <code>{inhouse}</code>, your team knows who supplies it, and the study’s release tag is its version. Overrides record those answers, with who gave each and why. They are a data frame, or a CSV file, with the columns <code>component</code>, <code>field</code>, <code>value</code>, <code>asserted_by</code> and <code>reason</code>. <code>field</code> is one of <code>version</code>, <code>license_spdx</code>, <code>supplier_name</code>, <code>supplier_url</code>, <code>maintainer</code>, <code>purl</code> and <code>download_location</code>, and <code>component</code> is a name or <code>ref</code> from <code>sbom_components()</code>.</p>
+<p><img role="img" aria-label="One row of sbom-overrides.csv: inhouse, license_spdx, LicenseRef-Proprietary, Jo Reviewer, Agreed with legal (LEG-42). The columns are the component, a name or ref; the field, one of seven; the value, the answer; asserted_by, who said so; and reason, why." src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjgwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPk9uZSByb3cgb2Ygc2JvbS1vdmVycmlkZXMuY3N2LCBhbmQgd2hhdCBlYWNoIGNvbHVtbiBzYXlzPC90aXRsZT4KICA8ZGVzYyBpZD0iZCI+VGhlIHJvdzogaW5ob3VzZSwgbGljZW5zZV9zcGR4LCBMaWNlbnNlUmVmLVByb3ByaWV0YXJ5LCBKbyBSZXZpZXdlciwgQWdyZWVkIHdpdGggbGVnYWwgKExFRy00MikuIFRoZSBjb21wb25lbnQgaXMgYSBuYW1lIG9yIHJlZiBmcm9tIHNib21fY29tcG9uZW50cygpLiBUaGUgZmllbGQgaXMgb25lIG9mIHNldmVuLiBUaGUgdmFsdWUgaXMgdGhlIGFuc3dlci4gYXNzZXJ0ZWRfYnkgc2F5cyB3aG8gZ2F2ZSBpdCwgYW5kIHJlYXNvbiBzYXlzIHdoeS4gU2F2ZWQgYXMgc2JvbS1vdmVycmlkZXMuY3N2IGluIHRoZSBwcm9qZWN0IGZvbGRlciwgc2JvbSgpIGFwcGxpZXMgdGhlIHJvd3MuPC9kZXNjPgogIDxzdHlsZT4uc3tmb250LWZhbWlseTpzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSwiU2Vnb2UgVUkiLFJvYm90bywiSGVsdmV0aWNhIE5ldWUiLEFyaWFsLHNhbnMtc2VyaWZ9LmN7Zm9udC1mYW1pbHk6IkRJTiBDb25kZW5zZWQiLCJCYXJsb3cgQ29uZGVuc2VkIiwiUm9ib3RvIENvbmRlbnNlZCIsIkFyaWFsIE5hcnJvdyIsc3lzdGVtLXVpLHNhbnMtc2VyaWZ9Lm17Zm9udC1mYW1pbHk6dWktbW9ub3NwYWNlLFNGTW9uby1SZWd1bGFyLCJTRiBNb25vIixNZW5sbyxDb25zb2xhcywiTGliZXJhdGlvbiBNb25vIixtb25vc3BhY2V9LmNhcmR7ZmlsbDojRkJGNkVDfS5jb2Rle2ZpbGw6I0YyRThENX0uaW5re2ZpbGw6IzJFMjIxOH0uYm9keXtmaWxsOiM0RjQwMzB9Lm11dGVke2ZpbGw6IzdENkI1NX0uZmFpbnR7ZmlsbDojQTM5MjdBfS53YWx7ZmlsbDojNEEzMjE4fS5vbndhbHtmaWxsOiNGNkVCRDN9Lm9ud2FsbXtmaWxsOiNDREI4OTh9LndhbGNhcmR7ZmlsbDojNUM0MTI2fS53b29ke2ZpbGw6I0NEQTU2Q30ud29vZHNvZnR7ZmlsbDojRUVERkMyfS5hY2NlbnR7ZmlsbDojOUE1QTIyfS5vbmFjY2VudHtmaWxsOiNGRkY4RUN9LmZue2ZpbGw6IzhBNDYxMH0uc3Rye2ZpbGw6IzRFNkIzNX0uY29te2ZpbGw6IzlBOEE3Mn0ua2V5e2ZpbGw6IzZCNEEyQX0ub2t7ZmlsbDojM0Y3RDRFfS5va3NvZnR7ZmlsbDojRERFQkRBfS53YXJue2ZpbGw6I0EwNjQwRn0ud2FybnNvZnR7ZmlsbDojRjZFNkM2fS5mb2xkZXJ7ZmlsbDojQzk5NjNGfS53YWxmbntmaWxsOiNGMkMyN0V9LndhbG9re2ZpbGw6IzhGQ0I5Qn0uZXYxe2ZpbGw6IzlBNUEyMn0uZXYye2ZpbGw6IzNGN0Q0RX0uZXYze2ZpbGw6IzNFNkY4Nn0uZXJye2ZpbGw6I0E4MzIyQX0uZXJyc29mdHtmaWxsOiNGM0RBRDN9LnNsYXR7ZmlsbDojQzI5QTYxfS5zbGF0ZGFya3tmaWxsOiNCMDg4NTB9LmNyYXRle2ZpbGw6I0NEQTU2Q30ub25jcmF0ZXtmaWxsOiM0QTMyMTh9Lm9ud29vZHtmaWxsOiMzQjI4MTR9LmVkZ2Utc3tzdHJva2U6I0U2RDhCRTtmaWxsOm5vbmV9LnJhaWwtc3tzdHJva2U6I0NEQjg5ODtmaWxsOm5vbmV9LndhbHJhaWwtc3tzdHJva2U6IzdBNUEzODtmaWxsOm5vbmV9LmZpbGUtc3tzdHJva2U6I0EzOTI3QTtmaWxsOm5vbmV9LmFycm93LXN7c3Ryb2tlOiM5QTVBMjI7ZmlsbDpub25lfS5vbmFjY2VudC1ze3N0cm9rZTojRkZGOEVDO2ZpbGw6bm9uZX0ud2FsY2hlY2stc3tzdHJva2U6IzJFMjIxODtmaWxsOm5vbmV9LnNlYW0tc3tzdHJva2U6I0IwODg1MDtmaWxsOm5vbmV9LndhbC1ze3N0cm9rZTojNEEzMjE4O2ZpbGw6bm9uZX0uaW5rLXN7c3Ryb2tlOiMyRTIyMTg7ZmlsbDpub25lfS5sZWFkLXN7c3Ryb2tlOiNCOUE0ODY7ZmlsbDpub25lfS5jcmF0ZWZyLXN7c3Ryb2tlOiM0QTMyMTg7ZmlsbDpub25lfTwvc3R5bGU+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjE2IiB5PSIxNiIgd2lkdGg9IjY4OCIgaGVpZ2h0PSI2MiIgcng9IjEwIi8+CiAgPHRleHQgY2xhc3M9Im0gaW5rIiB4PSIzNCIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCI+aW5ob3VzZTwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmYWludCIgeD0iODYuNSIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSI+LDwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBpbmsiIHg9Ijk0IiB5PSI1MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIj5saWNlbnNlX3NwZHg8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjE4NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSI+LDwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBzdHIiIHg9IjE5MS41IiB5PSI1MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIj5MaWNlbnNlUmVmLVByb3ByaWV0YXJ5PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJtIGZhaW50IiB4PSIzNTYuNSIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSI+LDwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBpbmsiIHg9IjM2NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCI+Sm8gUmV2aWV3ZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjQ0Ni41IiB5PSI1MyIgZm9udC1zaXplPSIxMi41Ij4sPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJtIGluayIgeD0iNDU0IiB5PSI1MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIj5BZ3JlZWQgd2l0aCBsZWdhbCAoTEVHLTQyKS48L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTM1IDkyIHY3IEg4NS41IHYtNyIvPgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik02MC4yIDk5IHYxNCIvPgogIDx0ZXh0IGNsYXNzPSJtIGFjY2VudCIgeD0iNjAuMiIgeT0iMTMxIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5jb21wb25lbnQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSI2MC4yIiB5PSIxNTAiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmEgbmFtZSBvciByZWY8L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTk1IDkyIHY3IEgxODMgdi03Ii8+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTEzOSA5OSB2NjIiLz4KICA8dGV4dCBjbGFzcz0ibSBhY2NlbnQiIHg9IjEzOSIgeT0iMTc5IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5maWVsZDwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjEzOSIgeT0iMTk4IiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5vbmUgb2Ygc2V2ZW4gZmllbGRzPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xOTIuNSA5MiB2NyBIMzU1LjUgdi03Ii8+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI3NCA5OSB2MTQiLz4KICA8dGV4dCBjbGFzcz0ibSBhY2NlbnQiIHg9IjI3NCIgeT0iMTMxIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj52YWx1ZTwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjI3NCIgeT0iMTUwIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj50aGUgYW5zd2VyPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0zNjUgOTIgdjcgSDQ0NS41IHYtNyIvPgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00MDUuMiA5OSB2NjIiLz4KICA8dGV4dCBjbGFzcz0ibSBhY2NlbnQiIHg9IjQwNS4yIiB5PSIxNzkiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmFzc2VydGVkX2J5PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iNDA1LjIiIHk9IjE5OCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+d2hvIHNhaWQgc288L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTQ1NSA5MiB2NyBINjU1LjUgdi03Ii8+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTU1NS4yIDk5IHYxNCIvPgogIDx0ZXh0IGNsYXNzPSJtIGFjY2VudCIgeD0iNTU1LjIiIHk9IjEzMSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cmVhc29uPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iNTU1LjIiIHk9IjE1MCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YW5kIHdoeTwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyIgeD0iMTYiIHk9IjI2MiIgZm9udC1zaXplPSIxNC41IiB4bWw6c3BhY2U9InByZXNlcnZlIj48dHNwYW4gY2xhc3M9Im11dGVkIj5TYXZlIHRoZSByb3dzIGFzIDwvdHNwYW4+PHRzcGFuIGNsYXNzPSJmbiBtIj5zYm9tLW92ZXJyaWRlcy5jc3Y8L3RzcGFuPjx0c3BhbiBjbGFzcz0ibXV0ZWQiPiBpbiB0aGUgcHJvamVjdCBmb2xkZXIuPC90c3Bhbj48L3RleHQ+Cjwvc3ZnPgo=" class="sb-fig sb-light" alt="One row of sbom-overrides.csv: inhouse, license_spdx, LicenseRef-Proprietary, Jo Reviewer, Agreed with legal (LEG-42). The columns are the component, a name or ref; the field, one of seven; the value, the answer; asserted_by, who said so; and reason, why."> <img role="img" aria-label src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjgwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPk9uZSByb3cgb2Ygc2JvbS1vdmVycmlkZXMuY3N2LCBhbmQgd2hhdCBlYWNoIGNvbHVtbiBzYXlzPC90aXRsZT4KICA8ZGVzYyBpZD0iZCI+VGhlIHJvdzogaW5ob3VzZSwgbGljZW5zZV9zcGR4LCBMaWNlbnNlUmVmLVByb3ByaWV0YXJ5LCBKbyBSZXZpZXdlciwgQWdyZWVkIHdpdGggbGVnYWwgKExFRy00MikuIFRoZSBjb21wb25lbnQgaXMgYSBuYW1lIG9yIHJlZiBmcm9tIHNib21fY29tcG9uZW50cygpLiBUaGUgZmllbGQgaXMgb25lIG9mIHNldmVuLiBUaGUgdmFsdWUgaXMgdGhlIGFuc3dlci4gYXNzZXJ0ZWRfYnkgc2F5cyB3aG8gZ2F2ZSBpdCwgYW5kIHJlYXNvbiBzYXlzIHdoeS4gU2F2ZWQgYXMgc2JvbS1vdmVycmlkZXMuY3N2IGluIHRoZSBwcm9qZWN0IGZvbGRlciwgc2JvbSgpIGFwcGxpZXMgdGhlIHJvd3MuPC9kZXNjPgogIDxzdHlsZT4uc3tmb250LWZhbWlseTpzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSwiU2Vnb2UgVUkiLFJvYm90bywiSGVsdmV0aWNhIE5ldWUiLEFyaWFsLHNhbnMtc2VyaWZ9LmN7Zm9udC1mYW1pbHk6IkRJTiBDb25kZW5zZWQiLCJCYXJsb3cgQ29uZGVuc2VkIiwiUm9ib3RvIENvbmRlbnNlZCIsIkFyaWFsIE5hcnJvdyIsc3lzdGVtLXVpLHNhbnMtc2VyaWZ9Lm17Zm9udC1mYW1pbHk6dWktbW9ub3NwYWNlLFNGTW9uby1SZWd1bGFyLCJTRiBNb25vIixNZW5sbyxDb25zb2xhcywiTGliZXJhdGlvbiBNb25vIixtb25vc3BhY2V9LmNhcmR7ZmlsbDojMjQxQjEzfS5jb2Rle2ZpbGw6IzJFMjQxQX0uaW5re2ZpbGw6I0YyRTZDRn0uYm9keXtmaWxsOiNEOEM4QUN9Lm11dGVke2ZpbGw6I0E4OTU3QX0uZmFpbnR7ZmlsbDojN0Y2RTU4fS53YWx7ZmlsbDojRTlEOEI4fS5vbndhbHtmaWxsOiMyRTIyMTh9Lm9ud2FsbXtmaWxsOiM2RTVBNDJ9LndhbGNhcmR7ZmlsbDojRENDNkEwfS53b29ke2ZpbGw6I0NEQTU2Q30ud29vZHNvZnR7ZmlsbDojM0YzMDIyfS5hY2NlbnR7ZmlsbDojRTNBQTY4fS5vbmFjY2VudHtmaWxsOiMyNDFCMTN9LmZue2ZpbGw6I0VEQjQ2Q30uc3Rye2ZpbGw6I0E5Qzk4QX0uY29te2ZpbGw6IzhDN0E2Mn0ua2V5e2ZpbGw6I0Q5Qjg4Rn0ub2t7ZmlsbDojODZDOTk0fS5va3NvZnR7ZmlsbDojMjAzNTJBfS53YXJue2ZpbGw6I0U4QjA0Qn0ud2FybnNvZnR7ZmlsbDojM0IyQzEyfS5mb2xkZXJ7ZmlsbDojRDlBNDQxfS53YWxmbntmaWxsOiM4QTQ2MTB9LndhbG9re2ZpbGw6IzNGN0Q0RX0uZXYxe2ZpbGw6I0UzQUE2OH0uZXYye2ZpbGw6Izg2Qzk5NH0uZXYze2ZpbGw6IzhEQkJEM30uZXJye2ZpbGw6I0U1NzM1Rn0uZXJyc29mdHtmaWxsOiMzQTFFMTh9LnNsYXR7ZmlsbDojNkE0QzJDfS5zbGF0ZGFya3tmaWxsOiM0QTMzMUR9LmNyYXRle2ZpbGw6IzVBM0YyNX0ub25jcmF0ZXtmaWxsOiNGMkU0QzZ9Lm9ud29vZHtmaWxsOiMyRTIyMTh9LmVkZ2Utc3tzdHJva2U6IzNEMkYyMjtmaWxsOm5vbmV9LnJhaWwtc3tzdHJva2U6IzVBNDYzMDtmaWxsOm5vbmV9LndhbHJhaWwtc3tzdHJva2U6I0I0OUE3NDtmaWxsOm5vbmV9LmZpbGUtc3tzdHJva2U6IzdGNkU1ODtmaWxsOm5vbmV9LmFycm93LXN7c3Ryb2tlOiNFM0FBNjg7ZmlsbDpub25lfS5vbmFjY2VudC1ze3N0cm9rZTojMjQxQjEzO2ZpbGw6bm9uZX0ud2FsY2hlY2stc3tzdHJva2U6I0Y2RUJEMztmaWxsOm5vbmV9LnNlYW0tc3tzdHJva2U6IzRFMzgyMDtmaWxsOm5vbmV9LndhbC1ze3N0cm9rZTojRDJBRTc4O2ZpbGw6bm9uZX0uaW5rLXN7c3Ryb2tlOiNGMkU2Q0Y7ZmlsbDpub25lfS5sZWFkLXN7c3Ryb2tlOiM2RTVBNDI7ZmlsbDpub25lfS5jcmF0ZWZyLXN7c3Ryb2tlOiNEMkFFNzg7ZmlsbDpub25lfTwvc3R5bGU+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjE2IiB5PSIxNiIgd2lkdGg9IjY4OCIgaGVpZ2h0PSI2MiIgcng9IjEwIi8+CiAgPHRleHQgY2xhc3M9Im0gaW5rIiB4PSIzNCIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCI+aW5ob3VzZTwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmYWludCIgeD0iODYuNSIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSI+LDwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBpbmsiIHg9Ijk0IiB5PSI1MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIj5saWNlbnNlX3NwZHg8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjE4NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSI+LDwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBzdHIiIHg9IjE5MS41IiB5PSI1MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIj5MaWNlbnNlUmVmLVByb3ByaWV0YXJ5PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJtIGZhaW50IiB4PSIzNTYuNSIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSI+LDwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBpbmsiIHg9IjM2NCIgeT0iNTMiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjYwMCI+Sm8gUmV2aWV3ZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjQ0Ni41IiB5PSI1MyIgZm9udC1zaXplPSIxMi41Ij4sPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJtIGluayIgeD0iNDU0IiB5PSI1MyIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIj5BZ3JlZWQgd2l0aCBsZWdhbCAoTEVHLTQyKS48L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTM1IDkyIHY3IEg4NS41IHYtNyIvPgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik02MC4yIDk5IHYxNCIvPgogIDx0ZXh0IGNsYXNzPSJtIGFjY2VudCIgeD0iNjAuMiIgeT0iMTMxIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5jb21wb25lbnQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSI2MC4yIiB5PSIxNTAiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmEgbmFtZSBvciByZWY8L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTk1IDkyIHY3IEgxODMgdi03Ii8+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTEzOSA5OSB2NjIiLz4KICA8dGV4dCBjbGFzcz0ibSBhY2NlbnQiIHg9IjEzOSIgeT0iMTc5IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5maWVsZDwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjEzOSIgeT0iMTk4IiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5vbmUgb2Ygc2V2ZW4gZmllbGRzPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xOTIuNSA5MiB2NyBIMzU1LjUgdi03Ii8+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI3NCA5OSB2MTQiLz4KICA8dGV4dCBjbGFzcz0ibSBhY2NlbnQiIHg9IjI3NCIgeT0iMTMxIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj52YWx1ZTwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjI3NCIgeT0iMTUwIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj50aGUgYW5zd2VyPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0zNjUgOTIgdjcgSDQ0NS41IHYtNyIvPgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00MDUuMiA5OSB2NjIiLz4KICA8dGV4dCBjbGFzcz0ibSBhY2NlbnQiIHg9IjQwNS4yIiB5PSIxNzkiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmFzc2VydGVkX2J5PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iNDA1LjIiIHk9IjE5OCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+d2hvIHNhaWQgc288L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTQ1NSA5MiB2NyBINjU1LjUgdi03Ii8+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTU1NS4yIDk5IHYxNCIvPgogIDx0ZXh0IGNsYXNzPSJtIGFjY2VudCIgeD0iNTU1LjIiIHk9IjEzMSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cmVhc29uPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iNTU1LjIiIHk9IjE1MCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YW5kIHdoeTwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyIgeD0iMTYiIHk9IjI2MiIgZm9udC1zaXplPSIxNC41IiB4bWw6c3BhY2U9InByZXNlcnZlIj48dHNwYW4gY2xhc3M9Im11dGVkIj5TYXZlIHRoZSByb3dzIGFzIDwvdHNwYW4+PHRzcGFuIGNsYXNzPSJmbiBtIj5zYm9tLW92ZXJyaWRlcy5jc3Y8L3RzcGFuPjx0c3BhbiBjbGFzcz0ibXV0ZWQiPiBpbiB0aGUgcHJvamVjdCBmb2xkZXIuPC90c3Bhbj48L3RleHQ+Cjwvc3ZnPgo=" class="sb-fig sb-dark" aria-hidden="true" alt></p>
+<p><code>sbom()</code> applies a file called <code>sbom-overrides.csv</code> in the project folder by itself, so the answers live next to the code they describe. The examples include the study’s:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>overrides <span class="ot">&lt;-</span> <span class="fu">file.path</span>(study, <span class="st">&quot;sbom-overrides.csv&quot;</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">invisible</span>(<span class="fu">file.copy</span>(<span class="fu">sbom_example</span>(<span class="st">&quot;study-overrides.csv&quot;</span>), overrides))</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">read.csv</span>(overrides))</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 27%">
+<col style="width: 12%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">component</th>
+<th style="text-align: left;">field</th>
+<th style="text-align: left;">value</th>
+<th style="text-align: left;">asserted_by</th>
+<th style="text-align: left;">reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">R</td>
+<td style="text-align: left;">supplier_name</td>
+<td style="text-align: left;">The R Foundation</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Publisher of R.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">R</td>
+<td style="text-align: left;">purl</td>
+<td style="text-align: left;">pkg:generic/r@4.5.1</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">No purl type covers R itself.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">inhouse</td>
+<td style="text-align: left;">license_spdx</td>
+<td style="text-align: left;">LicenseRef-Proprietary</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Agreed with legal (LEG-42).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">inhouse</td>
+<td style="text-align: left;">supplier_name</td>
+<td style="text-align: left;">Example Pharma Ltd</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Built in house.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">inhouse</td>
+<td style="text-align: left;">purl</td>
+<td style="text-align: left;">pkg:generic/inhouse@0.3.0</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Internal package.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">study</td>
+<td style="text-align: left;">version</td>
+<td style="text-align: left;">2026.1</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Release tag of the study code.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">study</td>
+<td style="text-align: left;">supplier_name</td>
+<td style="text-align: left;">Example Pharma Ltd</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Our study.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">study</td>
+<td style="text-align: left;">purl</td>
+<td style="text-align: left;">pkg:generic/study@2026.1</td>
+<td style="text-align: left;">Jo Reviewer</td>
+<td style="text-align: left;">Our study.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>y <span class="ot">&lt;-</span> <span class="fu">sbom</span>(study, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts, <span class="at">author =</span> <span class="st">&quot;Jo Reviewer&quot;</span>)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">sbom_issues</span>(y)[, <span class="fu">c</span>(<span class="st">&quot;code&quot;</span>, <span class="st">&quot;message&quot;</span>)])</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 83%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">code</th>
+<th style="text-align: left;">message</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">drift-not-checked</td>
+<td style="text-align: left;">No project library was found, so the installed packages were not compared with renv.lock.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">validate_sbom</span>(y)</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; &lt;sbom&gt; object: PASS</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Profile: ntia-2021.</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; No findings.</span></span></code></pre></div>
+</div>
+<p>Each asserted field removed the issues it answered, and the content checks pass. To check the schema as well, write the file and validate that.</p>
+<p><img role="img" aria-label="The seven NTIA minimum elements of the study&#39;s SBOM. In the first draft, supplier, version, unique identifier and author fail, and component name, dependencies and timestamp pass. With the overrides and an author, all seven pass." src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNDEwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPlRoZSBOVElBIG1pbmltdW0gZWxlbWVudHMgb2YgdGhlIHN0dWR5JiN4Mjc7cyBTQk9NLCBiZWZvcmUgYW5kIGFmdGVyIHRoZSBvdmVycmlkZXM8L3RpdGxlPgogIDxkZXNjIGlkPSJkIj5TZXZlbiBlbGVtZW50cy4gSW4gdGhlIGZpcnN0IGRyYWZ0LCB0aGUgY29tcG9uZW50IG5hbWVzLCB0aGUgZGVwZW5kZW5jaWVzIGFuZCB0aGUgdGltZXN0YW1wIHBhc3MsIGFuZCBmb3VyIGZhaWw6IHN1cHBsaWVyICgyIGZpbmRpbmdzKSwgdmVyc2lvbiAoMSksIHVuaXF1ZSBpZGVudGlmaWVyICgzKSBhbmQgYXV0aG9yICgxKS4gV2l0aCB0aGUgb3ZlcnJpZGVzIGFuZCBhbiBhdXRob3IsIGFsbCBzZXZlbiBwYXNzLjwvZGVzYz4KICA8c3R5bGU+LnN7Zm9udC1mYW1pbHk6c3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sIlNlZ29lIFVJIixSb2JvdG8sIkhlbHZldGljYSBOZXVlIixBcmlhbCxzYW5zLXNlcmlmfS5je2ZvbnQtZmFtaWx5OiJESU4gQ29uZGVuc2VkIiwiQmFybG93IENvbmRlbnNlZCIsIlJvYm90byBDb25kZW5zZWQiLCJBcmlhbCBOYXJyb3ciLHN5c3RlbS11aSxzYW5zLXNlcmlmfS5te2ZvbnQtZmFtaWx5OnVpLW1vbm9zcGFjZSxTRk1vbm8tUmVndWxhciwiU0YgTW9ubyIsTWVubG8sQ29uc29sYXMsIkxpYmVyYXRpb24gTW9ubyIsbW9ub3NwYWNlfS5jYXJke2ZpbGw6I0ZCRjZFQ30uY29kZXtmaWxsOiNGMkU4RDV9Lmlua3tmaWxsOiMyRTIyMTh9LmJvZHl7ZmlsbDojNEY0MDMwfS5tdXRlZHtmaWxsOiM3RDZCNTV9LmZhaW50e2ZpbGw6I0EzOTI3QX0ud2Fse2ZpbGw6IzRBMzIxOH0ub253YWx7ZmlsbDojRjZFQkQzfS5vbndhbG17ZmlsbDojQ0RCODk4fS53YWxjYXJke2ZpbGw6IzVDNDEyNn0ud29vZHtmaWxsOiNDREE1NkN9Lndvb2Rzb2Z0e2ZpbGw6I0VFREZDMn0uYWNjZW50e2ZpbGw6IzlBNUEyMn0ub25hY2NlbnR7ZmlsbDojRkZGOEVDfS5mbntmaWxsOiM4QTQ2MTB9LnN0cntmaWxsOiM0RTZCMzV9LmNvbXtmaWxsOiM5QThBNzJ9LmtleXtmaWxsOiM2QjRBMkF9Lm9re2ZpbGw6IzNGN0Q0RX0ub2tzb2Z0e2ZpbGw6I0RERUJEQX0ud2FybntmaWxsOiNBMDY0MEZ9Lndhcm5zb2Z0e2ZpbGw6I0Y2RTZDNn0uZm9sZGVye2ZpbGw6I0M5OTYzRn0ud2FsZm57ZmlsbDojRjJDMjdFfS53YWxva3tmaWxsOiM4RkNCOUJ9LmV2MXtmaWxsOiM5QTVBMjJ9LmV2MntmaWxsOiMzRjdENEV9LmV2M3tmaWxsOiMzRTZGODZ9LmVycntmaWxsOiNBODMyMkF9LmVycnNvZnR7ZmlsbDojRjNEQUQzfS5zbGF0e2ZpbGw6I0MyOUE2MX0uc2xhdGRhcmt7ZmlsbDojQjA4ODUwfS5jcmF0ZXtmaWxsOiNDREE1NkN9Lm9uY3JhdGV7ZmlsbDojNEEzMjE4fS5vbndvb2R7ZmlsbDojM0IyODE0fS5lZGdlLXN7c3Ryb2tlOiNFNkQ4QkU7ZmlsbDpub25lfS5yYWlsLXN7c3Ryb2tlOiNDREI4OTg7ZmlsbDpub25lfS53YWxyYWlsLXN7c3Ryb2tlOiM3QTVBMzg7ZmlsbDpub25lfS5maWxlLXN7c3Ryb2tlOiNBMzkyN0E7ZmlsbDpub25lfS5hcnJvdy1ze3N0cm9rZTojOUE1QTIyO2ZpbGw6bm9uZX0ub25hY2NlbnQtc3tzdHJva2U6I0ZGRjhFQztmaWxsOm5vbmV9LndhbGNoZWNrLXN7c3Ryb2tlOiMyRTIyMTg7ZmlsbDpub25lfS5zZWFtLXN7c3Ryb2tlOiNCMDg4NTA7ZmlsbDpub25lfS53YWwtc3tzdHJva2U6IzRBMzIxODtmaWxsOm5vbmV9Lmluay1ze3N0cm9rZTojMkUyMjE4O2ZpbGw6bm9uZX0ubGVhZC1ze3N0cm9rZTojQjlBNDg2O2ZpbGw6bm9uZX0uY3JhdGVmci1ze3N0cm9rZTojNEEzMjE4O2ZpbGw6bm9uZX08L3N0eWxlPgogIDxyZWN0IGNsYXNzPSJjYXJkIGVkZ2UtcyIgc3Ryb2tlLXdpZHRoPSIxIiB4PSIxNiIgeT0iMTYiIHdpZHRoPSI2ODgiIGhlaWdodD0iMzc4IiByeD0iMTIiLz4KICA8dGV4dCBjbGFzcz0icyBtdXRlZCIgeD0iMzgiIHk9IjUyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIj5OVElBIG1pbmltdW0gZWxlbWVudDwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBtdXRlZCIgeD0iNDQ2IiB5PSI1MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Rmlyc3QgZHJhZnQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjU5NiIgeT0iNTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldpdGggb3ZlcnJpZGVzPC90ZXh0PgogIDxyZWN0IGNsYXNzPSJjb2RlIiB4PSIyNCIgeT0iNjYiIHdpZHRoPSI2NzIiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSIzOCIgeT0iOTEiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiPlN1cHBsaWVyPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIyMTIiIHk9IjkxIiBmb250LXNpemU9IjEzLjUiPjIgY29tcG9uZW50cyB3aXRob3V0IG9uZTwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJlcnIiIGN4PSI0NDYiIGN5PSI4NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDQyIDgyIEw0NTAgOTAgTTQ1MCA4MiBMNDQyIDkwIi8+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI1OTYiIGN5PSI4NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNTkyLjEgODYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjM4IiB5PSIxMzEiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiPkNvbXBvbmVudCBuYW1lPC90ZXh0PgogIDxjaXJjbGUgY2xhc3M9Im9rIiBjeD0iNDQ2IiBjeT0iMTI2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00NDIuMSAxMjYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjU5NiIgY3k9IjEyNiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNTkyLjEgMTI2LjMgbDIuOCAyLjggbDUuMSAtNS45Ii8+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjI0IiB5PSIxNDYiIHdpZHRoPSI2NzIiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSIzOCIgeT0iMTcxIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5WZXJzaW9uPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIyMTIiIHk9IjE3MSIgZm9udC1zaXplPSIxMy41Ij50aGUgc3R1ZHk8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0iZXJyIiBjeD0iNDQ2IiBjeT0iMTY2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00NDIgMTYyIEw0NTAgMTcwIE00NTAgMTYyIEw0NDIgMTcwIi8+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI1OTYiIGN5PSIxNjYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTU5Mi4xIDE2Ni4zIGwyLjggMi44IGw1LjEgLTUuOSIvPgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iMzgiIHk9IjIxMSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCI+VW5pcXVlIGlkZW50aWZpZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjIxMiIgeT0iMjExIiBmb250LXNpemU9IjEzLjUiPjMgd2l0aG91dCBhIHBhY2thZ2UgVVJMPC90ZXh0PgogIDxjaXJjbGUgY2xhc3M9ImVyciIgY3g9IjQ0NiIgY3k9IjIwNiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDQyIDIwMiBMNDUwIDIxMCBNNDUwIDIwMiBMNDQyIDIxMCIvPgogIDxjaXJjbGUgY2xhc3M9Im9rIiBjeD0iNTk2IiBjeT0iMjA2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik01OTIuMSAyMDYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8cmVjdCBjbGFzcz0iY29kZSIgeD0iMjQiIHk9IjIyNiIgd2lkdGg9IjY3MiIgaGVpZ2h0PSI0MCIgcng9IjYiLz4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjM4IiB5PSIyNTEiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiPkRlcGVuZGVuY2llczwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjQ0NiIgY3k9IjI0NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDQyLjEgMjQ2LjMgbDIuOCAyLjggbDUuMSAtNS45Ii8+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI1OTYiIGN5PSIyNDYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTU5Mi4xIDI0Ni4zIGwyLjggMi44IGw1LjEgLTUuOSIvPgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iMzgiIHk9IjI5MSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCI+QXV0aG9yIG9mIHRoZSBTQk9NPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIyMTIiIHk9IjI5MSIgZm9udC1zaXplPSIxMy41Ij5vbmx5IGEgdG9vbCBuYW1lZDwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJlcnIiIGN4PSI0NDYiIGN5PSIyODYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTQ0MiAyODIgTDQ1MCAyOTAgTTQ1MCAyODIgTDQ0MiAyOTAiLz4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjU5NiIgY3k9IjI4NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNTkyLjEgMjg2LjMgbDIuOCAyLjggbDUuMSAtNS45Ii8+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjI0IiB5PSIzMDYiIHdpZHRoPSI2NzIiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSIzOCIgeT0iMzMxIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5UaW1lc3RhbXA8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0NDYiIGN5PSIzMjYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTQ0Mi4xIDMyNi4zIGwyLjggMi44IGw1LjEgLTUuOSIvPgogIDxjaXJjbGUgY2xhc3M9Im9rIiBjeD0iNTk2IiBjeT0iMzI2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik01OTIuMSAzMjYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8cGF0aCBjbGFzcz0iZWRnZS1zIiBzdHJva2Utd2lkdGg9IjEuMiIgZD0iTTMyIDM1NiBMNjg4IDM1NiIvPgogIDx0ZXh0IGNsYXNzPSJtIGZuIiB4PSIzOCIgeT0iMzgwIiBmb250LXNpemU9IjE0Ij52YWxpZGF0ZV9zYm9tKHgpPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIGVyciIgeD0iNDQ2IiB5PSIzODAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmZhaWw8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgb2siIHg9IjU5NiIgeT0iMzgwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5wYXNzPC90ZXh0Pgo8L3N2Zz4K" class="sb-fig sb-light" alt="The seven NTIA minimum elements of the study&#39;s SBOM. In the first draft, supplier, version, unique identifier and author fail, and component name, dependencies and timestamp pass. With the overrides and an author, all seven pass."> <img role="img" aria-label src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNDEwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPlRoZSBOVElBIG1pbmltdW0gZWxlbWVudHMgb2YgdGhlIHN0dWR5JiN4Mjc7cyBTQk9NLCBiZWZvcmUgYW5kIGFmdGVyIHRoZSBvdmVycmlkZXM8L3RpdGxlPgogIDxkZXNjIGlkPSJkIj5TZXZlbiBlbGVtZW50cy4gSW4gdGhlIGZpcnN0IGRyYWZ0LCB0aGUgY29tcG9uZW50IG5hbWVzLCB0aGUgZGVwZW5kZW5jaWVzIGFuZCB0aGUgdGltZXN0YW1wIHBhc3MsIGFuZCBmb3VyIGZhaWw6IHN1cHBsaWVyICgyIGZpbmRpbmdzKSwgdmVyc2lvbiAoMSksIHVuaXF1ZSBpZGVudGlmaWVyICgzKSBhbmQgYXV0aG9yICgxKS4gV2l0aCB0aGUgb3ZlcnJpZGVzIGFuZCBhbiBhdXRob3IsIGFsbCBzZXZlbiBwYXNzLjwvZGVzYz4KICA8c3R5bGU+LnN7Zm9udC1mYW1pbHk6c3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sIlNlZ29lIFVJIixSb2JvdG8sIkhlbHZldGljYSBOZXVlIixBcmlhbCxzYW5zLXNlcmlmfS5je2ZvbnQtZmFtaWx5OiJESU4gQ29uZGVuc2VkIiwiQmFybG93IENvbmRlbnNlZCIsIlJvYm90byBDb25kZW5zZWQiLCJBcmlhbCBOYXJyb3ciLHN5c3RlbS11aSxzYW5zLXNlcmlmfS5te2ZvbnQtZmFtaWx5OnVpLW1vbm9zcGFjZSxTRk1vbm8tUmVndWxhciwiU0YgTW9ubyIsTWVubG8sQ29uc29sYXMsIkxpYmVyYXRpb24gTW9ubyIsbW9ub3NwYWNlfS5jYXJke2ZpbGw6IzI0MUIxM30uY29kZXtmaWxsOiMyRTI0MUF9Lmlua3tmaWxsOiNGMkU2Q0Z9LmJvZHl7ZmlsbDojRDhDOEFDfS5tdXRlZHtmaWxsOiNBODk1N0F9LmZhaW50e2ZpbGw6IzdGNkU1OH0ud2Fse2ZpbGw6I0U5RDhCOH0ub253YWx7ZmlsbDojMkUyMjE4fS5vbndhbG17ZmlsbDojNkU1QTQyfS53YWxjYXJke2ZpbGw6I0RDQzZBMH0ud29vZHtmaWxsOiNDREE1NkN9Lndvb2Rzb2Z0e2ZpbGw6IzNGMzAyMn0uYWNjZW50e2ZpbGw6I0UzQUE2OH0ub25hY2NlbnR7ZmlsbDojMjQxQjEzfS5mbntmaWxsOiNFREI0NkN9LnN0cntmaWxsOiNBOUM5OEF9LmNvbXtmaWxsOiM4QzdBNjJ9LmtleXtmaWxsOiNEOUI4OEZ9Lm9re2ZpbGw6Izg2Qzk5NH0ub2tzb2Z0e2ZpbGw6IzIwMzUyQX0ud2FybntmaWxsOiNFOEIwNEJ9Lndhcm5zb2Z0e2ZpbGw6IzNCMkMxMn0uZm9sZGVye2ZpbGw6I0Q5QTQ0MX0ud2FsZm57ZmlsbDojOEE0NjEwfS53YWxva3tmaWxsOiMzRjdENEV9LmV2MXtmaWxsOiNFM0FBNjh9LmV2MntmaWxsOiM4NkM5OTR9LmV2M3tmaWxsOiM4REJCRDN9LmVycntmaWxsOiNFNTczNUZ9LmVycnNvZnR7ZmlsbDojM0ExRTE4fS5zbGF0e2ZpbGw6IzZBNEMyQ30uc2xhdGRhcmt7ZmlsbDojNEEzMzFEfS5jcmF0ZXtmaWxsOiM1QTNGMjV9Lm9uY3JhdGV7ZmlsbDojRjJFNEM2fS5vbndvb2R7ZmlsbDojMkUyMjE4fS5lZGdlLXN7c3Ryb2tlOiMzRDJGMjI7ZmlsbDpub25lfS5yYWlsLXN7c3Ryb2tlOiM1QTQ2MzA7ZmlsbDpub25lfS53YWxyYWlsLXN7c3Ryb2tlOiNCNDlBNzQ7ZmlsbDpub25lfS5maWxlLXN7c3Ryb2tlOiM3RjZFNTg7ZmlsbDpub25lfS5hcnJvdy1ze3N0cm9rZTojRTNBQTY4O2ZpbGw6bm9uZX0ub25hY2NlbnQtc3tzdHJva2U6IzI0MUIxMztmaWxsOm5vbmV9LndhbGNoZWNrLXN7c3Ryb2tlOiNGNkVCRDM7ZmlsbDpub25lfS5zZWFtLXN7c3Ryb2tlOiM0RTM4MjA7ZmlsbDpub25lfS53YWwtc3tzdHJva2U6I0QyQUU3ODtmaWxsOm5vbmV9Lmluay1ze3N0cm9rZTojRjJFNkNGO2ZpbGw6bm9uZX0ubGVhZC1ze3N0cm9rZTojNkU1QTQyO2ZpbGw6bm9uZX0uY3JhdGVmci1ze3N0cm9rZTojRDJBRTc4O2ZpbGw6bm9uZX08L3N0eWxlPgogIDxyZWN0IGNsYXNzPSJjYXJkIGVkZ2UtcyIgc3Ryb2tlLXdpZHRoPSIxIiB4PSIxNiIgeT0iMTYiIHdpZHRoPSI2ODgiIGhlaWdodD0iMzc4IiByeD0iMTIiLz4KICA8dGV4dCBjbGFzcz0icyBtdXRlZCIgeD0iMzgiIHk9IjUyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIj5OVElBIG1pbmltdW0gZWxlbWVudDwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBtdXRlZCIgeD0iNDQ2IiB5PSI1MiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Rmlyc3QgZHJhZnQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjU5NiIgeT0iNTIiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldpdGggb3ZlcnJpZGVzPC90ZXh0PgogIDxyZWN0IGNsYXNzPSJjb2RlIiB4PSIyNCIgeT0iNjYiIHdpZHRoPSI2NzIiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSIzOCIgeT0iOTEiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiPlN1cHBsaWVyPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIyMTIiIHk9IjkxIiBmb250LXNpemU9IjEzLjUiPjIgY29tcG9uZW50cyB3aXRob3V0IG9uZTwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJlcnIiIGN4PSI0NDYiIGN5PSI4NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDQyIDgyIEw0NTAgOTAgTTQ1MCA4MiBMNDQyIDkwIi8+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI1OTYiIGN5PSI4NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNTkyLjEgODYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjM4IiB5PSIxMzEiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiPkNvbXBvbmVudCBuYW1lPC90ZXh0PgogIDxjaXJjbGUgY2xhc3M9Im9rIiBjeD0iNDQ2IiBjeT0iMTI2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00NDIuMSAxMjYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjU5NiIgY3k9IjEyNiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNTkyLjEgMTI2LjMgbDIuOCAyLjggbDUuMSAtNS45Ii8+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjI0IiB5PSIxNDYiIHdpZHRoPSI2NzIiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSIzOCIgeT0iMTcxIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5WZXJzaW9uPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIyMTIiIHk9IjE3MSIgZm9udC1zaXplPSIxMy41Ij50aGUgc3R1ZHk8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0iZXJyIiBjeD0iNDQ2IiBjeT0iMTY2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00NDIgMTYyIEw0NTAgMTcwIE00NTAgMTYyIEw0NDIgMTcwIi8+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI1OTYiIGN5PSIxNjYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTU5Mi4xIDE2Ni4zIGwyLjggMi44IGw1LjEgLTUuOSIvPgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iMzgiIHk9IjIxMSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCI+VW5pcXVlIGlkZW50aWZpZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjIxMiIgeT0iMjExIiBmb250LXNpemU9IjEzLjUiPjMgd2l0aG91dCBhIHBhY2thZ2UgVVJMPC90ZXh0PgogIDxjaXJjbGUgY2xhc3M9ImVyciIgY3g9IjQ0NiIgY3k9IjIwNiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDQyIDIwMiBMNDUwIDIxMCBNNDUwIDIwMiBMNDQyIDIxMCIvPgogIDxjaXJjbGUgY2xhc3M9Im9rIiBjeD0iNTk2IiBjeT0iMjA2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik01OTIuMSAyMDYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8cmVjdCBjbGFzcz0iY29kZSIgeD0iMjQiIHk9IjIyNiIgd2lkdGg9IjY3MiIgaGVpZ2h0PSI0MCIgcng9IjYiLz4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjM4IiB5PSIyNTEiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiPkRlcGVuZGVuY2llczwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjQ0NiIgY3k9IjI0NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDQyLjEgMjQ2LjMgbDIuOCAyLjggbDUuMSAtNS45Ii8+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI1OTYiIGN5PSIyNDYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTU5Mi4xIDI0Ni4zIGwyLjggMi44IGw1LjEgLTUuOSIvPgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iMzgiIHk9IjI5MSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCI+QXV0aG9yIG9mIHRoZSBTQk9NPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIyMTIiIHk9IjI5MSIgZm9udC1zaXplPSIxMy41Ij5vbmx5IGEgdG9vbCBuYW1lZDwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJlcnIiIGN4PSI0NDYiIGN5PSIyODYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTQ0MiAyODIgTDQ1MCAyOTAgTTQ1MCAyODIgTDQ0MiAyOTAiLz4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjU5NiIgY3k9IjI4NiIgcj0iOSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNTkyLjEgMjg2LjMgbDIuOCAyLjggbDUuMSAtNS45Ii8+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjI0IiB5PSIzMDYiIHdpZHRoPSI2NzIiIGhlaWdodD0iNDAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSIzOCIgeT0iMzMxIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5UaW1lc3RhbXA8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0NDYiIGN5PSIzMjYiIHI9IjkiLz4KICA8cGF0aCBjbGFzcz0ib25hY2NlbnQtcyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIgZD0iTTQ0Mi4xIDMyNi4zIGwyLjggMi44IGw1LjEgLTUuOSIvPgogIDxjaXJjbGUgY2xhc3M9Im9rIiBjeD0iNTk2IiBjeT0iMzI2IiByPSI5Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik01OTIuMSAzMjYuMyBsMi44IDIuOCBsNS4xIC01LjkiLz4KICA8cGF0aCBjbGFzcz0iZWRnZS1zIiBzdHJva2Utd2lkdGg9IjEuMiIgZD0iTTMyIDM1NiBMNjg4IDM1NiIvPgogIDx0ZXh0IGNsYXNzPSJtIGZuIiB4PSIzOCIgeT0iMzgwIiBmb250LXNpemU9IjE0Ij52YWxpZGF0ZV9zYm9tKHgpPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIGVyciIgeD0iNDQ2IiB5PSIzODAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmZhaWw8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgb2siIHg9IjU5NiIgeT0iMzgwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5wYXNzPC90ZXh0Pgo8L3N2Zz4K" class="sb-fig sb-dark" aria-hidden="true" alt></p>
+<p>Every assertion stays in the SBOM with its author and reason. When one contradicts a value <code>{sbom}</code> found, the SBOM uses the asserted value and adds an <code>override-conflict</code> issue that names both. An asserted version is exact, and the package URL follows it.</p>
+<h2 id="make-documents-reproducible">Make documents reproducible</h2>
+<p>Run <code>{sbom}</code> twice on the same inputs and you get the same file. The serial number or namespace of a document derives from its content, so the only thing that would differ is the creation time, and <code>timestamp</code> pins that:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="fu">write_sbom</span>(y, <span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;a.cdx.json&quot;</span>))</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">write_sbom</span>(<span class="fu">sbom</span>(study, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts, <span class="at">author =</span> <span class="st">&quot;Jo Reviewer&quot;</span>),</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;b.cdx.json&quot;</span>))</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="fu">unname</span>(tools<span class="sc">::</span><span class="fu">md5sum</span>(<span class="fu">c</span>(a, b)))</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;4b54e8161625ca5651c805a10dec3a77&quot; &quot;4b54e8161625ca5651c805a10dec3a77&quot;</span></span></code></pre></div>
+</div>
+<p>Without <code>timestamp</code>, <code>{sbom}</code> reads the <code>SOURCE_DATE_EPOCH</code> environment variable, the reproducible-builds convention, and notes that it did:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>old <span class="ot">&lt;-</span> <span class="fu">Sys.getenv</span>(<span class="st">&quot;SOURCE_DATE_EPOCH&quot;</span>, <span class="at">unset =</span> <span class="cn">NA</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Sys.setenv</span>(<span class="at">SOURCE_DATE_EPOCH =</span> <span class="st">&quot;1767225600&quot;</span>)</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>z <span class="ot">&lt;-</span> <span class="fu">sbom</span>(study, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">author =</span> <span class="st">&quot;Jo Reviewer&quot;</span>)</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>z<span class="sc">$</span>metadata<span class="sc">$</span>timestamp</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;2026-01-01 UTC&quot;</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="fu">grep</span>(<span class="st">&quot;SOURCE_DATE_EPOCH&quot;</span>, z<span class="sc">$</span>metadata<span class="sc">$</span>notes, <span class="at">value =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;The timestamp comes from the SOURCE_DATE_EPOCH environment variable.&quot;</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">is.na</span>(old)) <span class="fu">Sys.unsetenv</span>(<span class="st">&quot;SOURCE_DATE_EPOCH&quot;</span>) <span class="cf">else</span> <span class="fu">Sys.setenv</span>(<span class="at">SOURCE_DATE_EPOCH =</span> old)</span></code></pre></div>
+</div>
+<p>Nix sets <code>SOURCE_DATE_EPOCH</code> to 1980-01-01 in every <code>nix-shell</code>, which is reproducible but is not when the SBOM was made. <code>{sbom}</code> adds a note when the timestamp is that placeholder.</p>
+<h2 id="export-a-csv-for-reviewers">Export a CSV for reviewers</h2>
+<p>Reviewers often want a table they can filter, sort and annotate. <code>format = &quot;csv&quot;</code> writes one row per component, with the issues and the assertions in plain columns. It is not an SBOM standard, and <code>format = &quot;all&quot;</code> leaves it out.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>csv <span class="ot">&lt;-</span> <span class="fu">write_sbom</span>(y, <span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;study.csv&quot;</span>))</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>inventory <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(csv, <span class="at">fileEncoding =</span> <span class="st">&quot;UTF-8-BOM&quot;</span>)</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(inventory[, <span class="fu">c</span>(<span class="st">&quot;name&quot;</span>, <span class="st">&quot;version&quot;</span>, <span class="st">&quot;license&quot;</span>, <span class="st">&quot;supplier&quot;</span>, <span class="st">&quot;asserted&quot;</span>)])</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 2%">
+<col style="width: 10%">
+<col style="width: 6%">
+<col style="width: 76%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">name</th>
+<th style="text-align: left;">version</th>
+<th style="text-align: left;">license</th>
+<th style="text-align: left;">supplier</th>
+<th style="text-align: left;">asserted</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">study</td>
+<td style="text-align: left;">2026.1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Example Pharma Ltd</td>
+<td style="text-align: left;">version=2026.1 (Jo Reviewer: Release tag of the study code.); supplier_name=Example Pharma Ltd (Jo Reviewer: Our study.); purl=pkg:generic/study@2026.1 (Jo Reviewer: Our study.)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">R</td>
+<td style="text-align: left;">4.5.1</td>
+<td style="text-align: left;">GPL-2.0-only OR GPL-3.0-only</td>
+<td style="text-align: left;">The R Foundation</td>
+<td style="text-align: left;">supplier_name=The R Foundation (Jo Reviewer: Publisher of R.); purl=pkg:generic/r@4.5.1 (Jo Reviewer: No purl type covers R itself.)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">inhouse</td>
+<td style="text-align: left;">0.3.0</td>
+<td style="text-align: left;">LicenseRef-Proprietary</td>
+<td style="text-align: left;">Example Pharma Ltd</td>
+<td style="text-align: left;">license_spdx=LicenseRef-Proprietary (Jo Reviewer: Agreed with legal (LEG-42).); supplier_name=Example Pharma Ltd (Jo Reviewer: Built in house.); purl=pkg:generic/inhouse@0.3.0 (Jo Reviewer: Internal package.)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">holeypkg</td>
+<td style="text-align: left;">1.0.0</td>
+<td style="text-align: left;">MIT</td>
+<td style="text-align: left;">CRAN</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The file starts with a byte-order mark so that spreadsheets read it as UTF-8, hence the <code>fileEncoding</code>. Any value that starts with <code>=</code>, <code>+</code>, <code>-</code> or <code>@</code> gets a leading apostrophe, so a spreadsheet will not run a crafted value as a formula. Real names, versions and dates never start that way.</p>
+<h2 id="add-security-advisories">Add security advisories</h2>
+<p>Advisories are off by default. With <code>advisories = TRUE</code>, <code>{sbom}</code> downloads OSV’s export of the R Consortium advisory database and matches it on your machine, so no package name is sent anywhere. It then looks up the CVSS rating of each upstream record the advisories name at <code>api.osv.dev</code>, sending only those public ids.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom</span>(study, <span class="at">advisories =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
+</div>
+<p>On a server without network access, download <code>https://osv-vulnerabilities.storage.googleapis.com/CRAN/all.zip</code> elsewhere and pass its path. It is read where it is, offline and without ratings. The examples include such a file, holding one made-up advisory against <code>{holeypkg}</code> 1.0.0:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>all_zip <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;osv-all.zip&quot;</span>)</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>adv <span class="ot">&lt;-</span> <span class="fu">sbom</span>(study, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts, <span class="at">author =</span> <span class="st">&quot;Jo Reviewer&quot;</span>,</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">advisories =</span> all_zip)</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>adv</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; &lt;sbom&gt; study 2026.1</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Components: 4</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Relationships: 2</span></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Issues: 2 (see sbom_issues())</span></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Advisories: 1 listed by OSV for these exact versions.</span></span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">sbom_advisories</span>(adv)[, <span class="fu">c</span>(<span class="st">&quot;id&quot;</span>, <span class="st">&quot;name&quot;</span>, <span class="st">&quot;version&quot;</span>, <span class="st">&quot;fixed&quot;</span>, <span class="st">&quot;summary&quot;</span>)])</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 11%">
+<col style="width: 10%">
+<col style="width: 7%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">id</th>
+<th style="text-align: left;">name</th>
+<th style="text-align: left;">version</th>
+<th style="text-align: left;">fixed</th>
+<th style="text-align: left;">summary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">EXAMPLE-2026-1</td>
+<td style="text-align: left;">holeypkg</td>
+<td style="text-align: left;">1.0.0</td>
+<td style="text-align: left;">1.0.1</td>
+<td style="text-align: left;">A made-up advisory for sbom’s examples</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Only exact versions of packages with a CRAN package URL are compared, which includes packages from CRAN-like repositories. A package without an exact version, or one not known to come from CRAN (not installed, or installed from a local source, GitHub, GitLab, Bitbucket or git), is named in an issue instead. OSV does not cover Bioconductor packages yet, so an SBOM that holds one gets a note that the advisory database leaves them out. Here <code>{inhouse}</code> now has a generic package URL, so its issue names it as not known to come from CRAN:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_issues</span>(adv)<span class="sc">$</span>message[<span class="fu">startsWith</span>(<span class="fu">sbom_issues</span>(adv)<span class="sc">$</span>code, <span class="st">&quot;advisories-&quot;</span>)]</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;1 R package is not known to come from CRAN, so OSV&#39;s advisories were not looked up for it (inhouse).&quot;</span></span></code></pre></div>
+</div>
+<p>The result lists what OSV publishes about these exact versions. A package without an advisory may still have flaws that nobody has reported, and an upstream CVSS rating rates the upstream flaw, not how exposed the R package is. The advisories are written into CycloneDX, SPDX 2 and SPDX 3 output, and <code>read_sbom()</code> reads them back. A SWID tag has no field for advisories, so it lists none and carries a note pointing to the other formats.</p>
+<p>An SBOM built without advisories carries a note that it lists none, so an empty list is not mistaken for a clean result:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">grep</span>(<span class="st">&quot;advisory&quot;</span>, y<span class="sc">$</span>metadata<span class="sc">$</span>notes, <span class="at">value =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;No advisory data was on hand for this file, so it lists no advisories.&quot;</span></span></code></pre></div>
+</div>
+<p>When the advisory data cannot be downloaded or read, the call fails with an error that names the problem. <code>advisories_on_error = &quot;continue&quot;</code> builds the SBOM anyway, with a warning, an issue and that same note:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>broken <span class="ot">&lt;-</span> <span class="fu">file.path</span>(<span class="fu">tempdir</span>(), <span class="st">&quot;broken.zip&quot;</span>)</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="st">&quot;not a zip file&quot;</span>, broken)</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>w <span class="ot">&lt;-</span> <span class="fu">sbom</span>(study, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts, <span class="at">author =</span> <span class="st">&quot;Jo Reviewer&quot;</span>,</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">advisories =</span> broken, <span class="at">advisories_on_error =</span> <span class="st">&quot;continue&quot;</span>)</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Warning in sbom(study, system = FALSE, timestamp = ts, author = &quot;Jo Reviewer&quot;, : OSV&#39;s advisory data could not be read (broken.zip is damaged: it is not a zip</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; file), so this SBOM lists no advisories.</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_issues</span>(w)<span class="sc">$</span>message[<span class="fu">sbom_issues</span>(w)<span class="sc">$</span>code <span class="sc">==</span> <span class="st">&quot;advisories-unavailable&quot;</span>]</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;sbom could not read OSV&#39;s advisory data (broken.zip is damaged: it is not a zip file), so this file lists no advisories.&quot;</span></span></code></pre></div>
+</div>
+
+
+
+
+
+</body></html>

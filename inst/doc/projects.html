@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>SBOMs for projects</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+}
+pre.numberSource { margin-left: 3em; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+</style>
+</head>
+
+<body>
+
+
+<header id="title-block-header">
+<h1 class="title">SBOMs for projects</h1>
+
+</header>
+
+
+<style>
+.sb-fig{display:block;margin:1.75rem auto !important;max-width:100%;height:auto;border:0 !important;padding:0 !important;background:none !important;border-radius:0 !important}
+.sb-dark{display:none}
+[data-bs-theme=dark] .sb-light{display:none}
+[data-bs-theme=dark] .sb-dark{display:block}
+</style>
+<p>Most R code that ends up in front of an auditor is not a package. It is an analysis, a report or a Shiny app, and what it depends on is written down, if at all, in an <code>{renv}</code> lockfile, a Posit Connect manifest, a Nix file or nowhere but the code. This guide shows what <code>{sbom}</code> makes of each, using the small examples that come with it. <code>sbom_example()</code> lists them and returns their paths.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(sbom)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>ts <span class="ot">&lt;-</span> <span class="fu">as.POSIXct</span>(<span class="st">&quot;2026-01-01&quot;</span>, <span class="at">tz =</span> <span class="st">&quot;UTC&quot;</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_example</span>()</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  [1] &quot;PACKAGES&quot;               &quot;analysis&quot;               &quot;analysis-manifest.json&quot;</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  [4] &quot;connect-app&quot;            &quot;dashboard.cdx.json&quot;     &quot;library&quot;               </span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  [7] &quot;nix-project&quot;            &quot;osv-all.zip&quot;            &quot;report-after&quot;          </span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [10] &quot;report-before&quot;          &quot;shiny-app&quot;              &quot;study&quot;                 </span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [13] &quot;study-overrides.csv&quot;</span></span></code></pre></div>
+</div>
+<h2 id="start-from-a-project-folder">Start from a project folder</h2>
+<p>The <code>analysis</code> example is a script and an <code>{renv}</code> lockfile. The script uses three packages; the lockfile pins only two. <code>copy = TRUE</code> copies the example into a temporary folder, so that this guide can add a file to it later.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>proj <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;analysis&quot;</span>, <span class="at">copy =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">list.files</span>(proj)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;analysis.R&quot; &quot;renv.lock&quot;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="fu">readLines</span>(<span class="fu">file.path</span>(proj, <span class="st">&quot;analysis.R&quot;</span>)))</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; library(cli)</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; x &lt;- jsonlite::fromJSON(&#39;[1, 2, 3]&#39;)</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; doc &lt;- xml2::read_xml(&#39;&lt;a/&gt;&#39;)</span></span></code></pre></div>
+</div>
+<p><code>sbom()</code> looks at what the folder holds and builds the SBOM from the strongest source it finds: <code>renv.lock</code>, then a Posit Connect <code>manifest.json</code>, then a <code>default.nix</code>, then a package <code>DESCRIPTION</code>, and last a scan of the R code. <code>{sbom}</code> reads every other source in the folder to cross-check the first, and records an issue for each disagreement.</p>
+<p><img role="img" aria-label="Five sources, strongest first: renv.lock, manifest.json, default.nix, DESCRIPTION and the R code, as bars of decreasing length. In the analysis example, renv.lock builds the SBOM, manifest.json and the code cross-check it, and default.nix and DESCRIPTION are not in the folder." src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPkhvdyBzdHJvbmdseSBzYm9tKCkgdHJ1c3RzIGVhY2ggc291cmNlIGluIGEgcHJvamVjdCBmb2xkZXI8L3RpdGxlPgogIDxkZXNjIGlkPSJkIj5GaXZlIHNvdXJjZXMsIGFzIGJhcnMgZnJvbSBzdHJvbmdlc3QgdG8gd2Vha2VzdDogcmVudi5sb2NrLCBtYW5pZmVzdC5qc29uLCBkZWZhdWx0Lm5peCwgREVTQ1JJUFRJT04gYW5kIHRoZSBSIGNvZGUuIHNib20oKSBidWlsZHMgZnJvbSB0aGUgc3Ryb25nZXN0IG9uZSBwcmVzZW50IGFuZCBjcm9zcy1jaGVja3MgaXQgYWdhaW5zdCB0aGUgb3RoZXJzLiBJbiB0aGUgYW5hbHlzaXMgZXhhbXBsZSwgcmVudi5sb2NrIGJ1aWxkcyB0aGUgU0JPTTsgbWFuaWZlc3QuanNvbiBhbmQgdGhlIGNvZGUgY3Jvc3MtY2hlY2sgaXQ7IGRlZmF1bHQubml4IGFuZCBERVNDUklQVElPTiBhcmUgbm90IGluIHRoZSBmb2xkZXIuPC9kZXNjPgogIDxzdHlsZT4uc3tmb250LWZhbWlseTpzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSwiU2Vnb2UgVUkiLFJvYm90bywiSGVsdmV0aWNhIE5ldWUiLEFyaWFsLHNhbnMtc2VyaWZ9LmN7Zm9udC1mYW1pbHk6IkRJTiBDb25kZW5zZWQiLCJCYXJsb3cgQ29uZGVuc2VkIiwiUm9ib3RvIENvbmRlbnNlZCIsIkFyaWFsIE5hcnJvdyIsc3lzdGVtLXVpLHNhbnMtc2VyaWZ9Lm17Zm9udC1mYW1pbHk6dWktbW9ub3NwYWNlLFNGTW9uby1SZWd1bGFyLCJTRiBNb25vIixNZW5sbyxDb25zb2xhcywiTGliZXJhdGlvbiBNb25vIixtb25vc3BhY2V9LmNhcmR7ZmlsbDojRkJGNkVDfS5jb2Rle2ZpbGw6I0YyRThENX0uaW5re2ZpbGw6IzJFMjIxOH0uYm9keXtmaWxsOiM0RjQwMzB9Lm11dGVke2ZpbGw6IzdENkI1NX0uZmFpbnR7ZmlsbDojQTM5MjdBfS53YWx7ZmlsbDojNEEzMjE4fS5vbndhbHtmaWxsOiNGNkVCRDN9Lm9ud2FsbXtmaWxsOiNDREI4OTh9LndhbGNhcmR7ZmlsbDojNUM0MTI2fS53b29ke2ZpbGw6I0NEQTU2Q30ud29vZHNvZnR7ZmlsbDojRUVERkMyfS5hY2NlbnR7ZmlsbDojOUE1QTIyfS5vbmFjY2VudHtmaWxsOiNGRkY4RUN9LmZue2ZpbGw6IzhBNDYxMH0uc3Rye2ZpbGw6IzRFNkIzNX0uY29te2ZpbGw6IzlBOEE3Mn0ua2V5e2ZpbGw6IzZCNEEyQX0ub2t7ZmlsbDojM0Y3RDRFfS5va3NvZnR7ZmlsbDojRERFQkRBfS53YXJue2ZpbGw6I0EwNjQwRn0ud2FybnNvZnR7ZmlsbDojRjZFNkM2fS5mb2xkZXJ7ZmlsbDojQzk5NjNGfS53YWxmbntmaWxsOiNGMkMyN0V9LndhbG9re2ZpbGw6IzhGQ0I5Qn0uZXYxe2ZpbGw6IzlBNUEyMn0uZXYye2ZpbGw6IzNGN0Q0RX0uZXYze2ZpbGw6IzNFNkY4Nn0uZXJye2ZpbGw6I0E4MzIyQX0uZXJyc29mdHtmaWxsOiNGM0RBRDN9LnNsYXR7ZmlsbDojQzI5QTYxfS5zbGF0ZGFya3tmaWxsOiNCMDg4NTB9LmNyYXRle2ZpbGw6I0NEQTU2Q30ub25jcmF0ZXtmaWxsOiM0QTMyMTh9Lm9ud29vZHtmaWxsOiMzQjI4MTR9LmVkZ2Utc3tzdHJva2U6I0U2RDhCRTtmaWxsOm5vbmV9LnJhaWwtc3tzdHJva2U6I0NEQjg5ODtmaWxsOm5vbmV9LndhbHJhaWwtc3tzdHJva2U6IzdBNUEzODtmaWxsOm5vbmV9LmZpbGUtc3tzdHJva2U6I0EzOTI3QTtmaWxsOm5vbmV9LmFycm93LXN7c3Ryb2tlOiM5QTVBMjI7ZmlsbDpub25lfS5vbmFjY2VudC1ze3N0cm9rZTojRkZGOEVDO2ZpbGw6bm9uZX0ud2FsY2hlY2stc3tzdHJva2U6IzJFMjIxODtmaWxsOm5vbmV9LnNlYW0tc3tzdHJva2U6I0IwODg1MDtmaWxsOm5vbmV9LndhbC1ze3N0cm9rZTojNEEzMjE4O2ZpbGw6bm9uZX0uaW5rLXN7c3Ryb2tlOiMyRTIyMTg7ZmlsbDpub25lfS5sZWFkLXN7c3Ryb2tlOiNCOUE0ODY7ZmlsbDpub25lfS5jcmF0ZWZyLXN7c3Ryb2tlOiM0QTMyMTg7ZmlsbDpub25lfTwvc3R5bGU+CiAgPHRleHQgY2xhc3M9ImMgaW5rIiB4PSIxNiIgeT0iMzYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkV2aWRlbmNlIHN0cmVuZ3RoPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIxNiIgeT0iNTgiIGZvbnQtc2l6ZT0iMTQiPmluIHRoZSBhbmFseXNpcyBleGFtcGxlPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJtIGluayIgeD0iMTM2IiB5PSIxMDUiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJlbmQiPnJlbnYubG9jazwvdGV4dD4KICA8cmVjdCBjbGFzcz0id2FsIiB4PSIxNTAiIHk9Ijg0IiB3aWR0aD0iMzcwIiBoZWlnaHQ9IjMwIiByeD0iNiIvPgogIDx0ZXh0IGNsYXNzPSJzIGFjY2VudCIgeD0iNTMyIiB5PSIxMDQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiPmJ1aWxkcyB0aGUgU0JPTTwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBpbmsiIHg9IjEzNiIgeT0iMTQ3IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5tYW5pZmVzdC5qc29uPC90ZXh0PgogIDxyZWN0IGNsYXNzPSJ3b29kIiB4PSIxNTAiIHk9IjEyNiIgd2lkdGg9IjI5NiIgaGVpZ2h0PSIzMCIgcng9IjYiLz4KICA8dGV4dCBjbGFzcz0icyBhY2NlbnQiIHg9IjQ1OCIgeT0iMTQ2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIj5jcm9zcy1jaGVja3M8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjEzNiIgeT0iMTg5IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5kZWZhdWx0Lm5peDwvdGV4dD4KICA8cmVjdCBjbGFzcz0iY2FyZCBlZGdlLXMiIHN0cm9rZS13aWR0aD0iMSIgeD0iMTUwIiB5PSIxNjgiIHdpZHRoPSIyMjIiIGhlaWdodD0iMzAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgZmFpbnQiIHg9IjM4NCIgeT0iMTg4IiBmb250LXNpemU9IjE0Ij5ub3QgaW4gdGhpcyBmb2xkZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjEzNiIgeT0iMjMxIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5ERVNDUklQVElPTjwvdGV4dD4KICA8cmVjdCBjbGFzcz0iY2FyZCBlZGdlLXMiIHN0cm9rZS13aWR0aD0iMSIgeD0iMTUwIiB5PSIyMTAiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgZmFpbnQiIHg9IjMxMCIgeT0iMjMwIiBmb250LXNpemU9IjE0Ij5ub3QgaW4gdGhpcyBmb2xkZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gaW5rIiB4PSIxMzYiIHk9IjI3MyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+dGhlIFIgY29kZTwvdGV4dD4KICA8cmVjdCBjbGFzcz0id29vZCIgeD0iMTUwIiB5PSIyNTIiIHdpZHRoPSI3NCIgaGVpZ2h0PSIzMCIgcng9IjYiLz4KICA8dGV4dCBjbGFzcz0icyBhY2NlbnQiIHg9IjIzNiIgeT0iMjcyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIj5jcm9zcy1jaGVja3M8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjE1MCIgeT0iMzA0IiBmb250LXNpemU9IjEzIj5zdHJvbmdlcjwvdGV4dD4KICA8cGF0aCBjbGFzcz0ibGVhZC1zIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMjE2IDMwMCBINDUwIi8+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjUyMCIgeT0iMzA0IiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0iZW5kIj53ZWFrZXI8L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTIxNiAzMDAgbDcgLTQgTTIxNiAzMDAgbDcgNCIvPgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00NTAgMzAwIGwtNyAtNCBNNDUwIDMwMCBsLTcgNCIvPgo8L3N2Zz4K" class="sb-fig sb-light" alt="Five sources, strongest first: renv.lock, manifest.json, default.nix, DESCRIPTION and the R code, as bars of decreasing length. In the analysis example, renv.lock builds the SBOM, manifest.json and the code cross-check it, and default.nix and DESCRIPTION are not in the folder."> <img role="img" aria-label src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPkhvdyBzdHJvbmdseSBzYm9tKCkgdHJ1c3RzIGVhY2ggc291cmNlIGluIGEgcHJvamVjdCBmb2xkZXI8L3RpdGxlPgogIDxkZXNjIGlkPSJkIj5GaXZlIHNvdXJjZXMsIGFzIGJhcnMgZnJvbSBzdHJvbmdlc3QgdG8gd2Vha2VzdDogcmVudi5sb2NrLCBtYW5pZmVzdC5qc29uLCBkZWZhdWx0Lm5peCwgREVTQ1JJUFRJT04gYW5kIHRoZSBSIGNvZGUuIHNib20oKSBidWlsZHMgZnJvbSB0aGUgc3Ryb25nZXN0IG9uZSBwcmVzZW50IGFuZCBjcm9zcy1jaGVja3MgaXQgYWdhaW5zdCB0aGUgb3RoZXJzLiBJbiB0aGUgYW5hbHlzaXMgZXhhbXBsZSwgcmVudi5sb2NrIGJ1aWxkcyB0aGUgU0JPTTsgbWFuaWZlc3QuanNvbiBhbmQgdGhlIGNvZGUgY3Jvc3MtY2hlY2sgaXQ7IGRlZmF1bHQubml4IGFuZCBERVNDUklQVElPTiBhcmUgbm90IGluIHRoZSBmb2xkZXIuPC9kZXNjPgogIDxzdHlsZT4uc3tmb250LWZhbWlseTpzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSwiU2Vnb2UgVUkiLFJvYm90bywiSGVsdmV0aWNhIE5ldWUiLEFyaWFsLHNhbnMtc2VyaWZ9LmN7Zm9udC1mYW1pbHk6IkRJTiBDb25kZW5zZWQiLCJCYXJsb3cgQ29uZGVuc2VkIiwiUm9ib3RvIENvbmRlbnNlZCIsIkFyaWFsIE5hcnJvdyIsc3lzdGVtLXVpLHNhbnMtc2VyaWZ9Lm17Zm9udC1mYW1pbHk6dWktbW9ub3NwYWNlLFNGTW9uby1SZWd1bGFyLCJTRiBNb25vIixNZW5sbyxDb25zb2xhcywiTGliZXJhdGlvbiBNb25vIixtb25vc3BhY2V9LmNhcmR7ZmlsbDojMjQxQjEzfS5jb2Rle2ZpbGw6IzJFMjQxQX0uaW5re2ZpbGw6I0YyRTZDRn0uYm9keXtmaWxsOiNEOEM4QUN9Lm11dGVke2ZpbGw6I0E4OTU3QX0uZmFpbnR7ZmlsbDojN0Y2RTU4fS53YWx7ZmlsbDojRTlEOEI4fS5vbndhbHtmaWxsOiMyRTIyMTh9Lm9ud2FsbXtmaWxsOiM2RTVBNDJ9LndhbGNhcmR7ZmlsbDojRENDNkEwfS53b29ke2ZpbGw6I0NEQTU2Q30ud29vZHNvZnR7ZmlsbDojM0YzMDIyfS5hY2NlbnR7ZmlsbDojRTNBQTY4fS5vbmFjY2VudHtmaWxsOiMyNDFCMTN9LmZue2ZpbGw6I0VEQjQ2Q30uc3Rye2ZpbGw6I0E5Qzk4QX0uY29te2ZpbGw6IzhDN0E2Mn0ua2V5e2ZpbGw6I0Q5Qjg4Rn0ub2t7ZmlsbDojODZDOTk0fS5va3NvZnR7ZmlsbDojMjAzNTJBfS53YXJue2ZpbGw6I0U4QjA0Qn0ud2FybnNvZnR7ZmlsbDojM0IyQzEyfS5mb2xkZXJ7ZmlsbDojRDlBNDQxfS53YWxmbntmaWxsOiM4QTQ2MTB9LndhbG9re2ZpbGw6IzNGN0Q0RX0uZXYxe2ZpbGw6I0UzQUE2OH0uZXYye2ZpbGw6Izg2Qzk5NH0uZXYze2ZpbGw6IzhEQkJEM30uZXJye2ZpbGw6I0U1NzM1Rn0uZXJyc29mdHtmaWxsOiMzQTFFMTh9LnNsYXR7ZmlsbDojNkE0QzJDfS5zbGF0ZGFya3tmaWxsOiM0QTMzMUR9LmNyYXRle2ZpbGw6IzVBM0YyNX0ub25jcmF0ZXtmaWxsOiNGMkU0QzZ9Lm9ud29vZHtmaWxsOiMyRTIyMTh9LmVkZ2Utc3tzdHJva2U6IzNEMkYyMjtmaWxsOm5vbmV9LnJhaWwtc3tzdHJva2U6IzVBNDYzMDtmaWxsOm5vbmV9LndhbHJhaWwtc3tzdHJva2U6I0I0OUE3NDtmaWxsOm5vbmV9LmZpbGUtc3tzdHJva2U6IzdGNkU1ODtmaWxsOm5vbmV9LmFycm93LXN7c3Ryb2tlOiNFM0FBNjg7ZmlsbDpub25lfS5vbmFjY2VudC1ze3N0cm9rZTojMjQxQjEzO2ZpbGw6bm9uZX0ud2FsY2hlY2stc3tzdHJva2U6I0Y2RUJEMztmaWxsOm5vbmV9LnNlYW0tc3tzdHJva2U6IzRFMzgyMDtmaWxsOm5vbmV9LndhbC1ze3N0cm9rZTojRDJBRTc4O2ZpbGw6bm9uZX0uaW5rLXN7c3Ryb2tlOiNGMkU2Q0Y7ZmlsbDpub25lfS5sZWFkLXN7c3Ryb2tlOiM2RTVBNDI7ZmlsbDpub25lfS5jcmF0ZWZyLXN7c3Ryb2tlOiNEMkFFNzg7ZmlsbDpub25lfTwvc3R5bGU+CiAgPHRleHQgY2xhc3M9ImMgaW5rIiB4PSIxNiIgeT0iMzYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkV2aWRlbmNlIHN0cmVuZ3RoPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJzIG11dGVkIiB4PSIxNiIgeT0iNTgiIGZvbnQtc2l6ZT0iMTQiPmluIHRoZSBhbmFseXNpcyBleGFtcGxlPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJtIGluayIgeD0iMTM2IiB5PSIxMDUiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJlbmQiPnJlbnYubG9jazwvdGV4dD4KICA8cmVjdCBjbGFzcz0id2FsIiB4PSIxNTAiIHk9Ijg0IiB3aWR0aD0iMzcwIiBoZWlnaHQ9IjMwIiByeD0iNiIvPgogIDx0ZXh0IGNsYXNzPSJzIGFjY2VudCIgeD0iNTMyIiB5PSIxMDQiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiPmJ1aWxkcyB0aGUgU0JPTTwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBpbmsiIHg9IjEzNiIgeT0iMTQ3IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5tYW5pZmVzdC5qc29uPC90ZXh0PgogIDxyZWN0IGNsYXNzPSJ3b29kIiB4PSIxNTAiIHk9IjEyNiIgd2lkdGg9IjI5NiIgaGVpZ2h0PSIzMCIgcng9IjYiLz4KICA8dGV4dCBjbGFzcz0icyBhY2NlbnQiIHg9IjQ1OCIgeT0iMTQ2IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIj5jcm9zcy1jaGVja3M8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjEzNiIgeT0iMTg5IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5kZWZhdWx0Lm5peDwvdGV4dD4KICA8cmVjdCBjbGFzcz0iY2FyZCBlZGdlLXMiIHN0cm9rZS13aWR0aD0iMSIgeD0iMTUwIiB5PSIxNjgiIHdpZHRoPSIyMjIiIGhlaWdodD0iMzAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgZmFpbnQiIHg9IjM4NCIgeT0iMTg4IiBmb250LXNpemU9IjE0Ij5ub3QgaW4gdGhpcyBmb2xkZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZmFpbnQiIHg9IjEzNiIgeT0iMjMxIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5ERVNDUklQVElPTjwvdGV4dD4KICA8cmVjdCBjbGFzcz0iY2FyZCBlZGdlLXMiIHN0cm9rZS13aWR0aD0iMSIgeD0iMTUwIiB5PSIyMTAiIHdpZHRoPSIxNDgiIGhlaWdodD0iMzAiIHJ4PSI2Ii8+CiAgPHRleHQgY2xhc3M9InMgZmFpbnQiIHg9IjMxMCIgeT0iMjMwIiBmb250LXNpemU9IjE0Ij5ub3QgaW4gdGhpcyBmb2xkZXI8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gaW5rIiB4PSIxMzYiIHk9IjI3MyIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+dGhlIFIgY29kZTwvdGV4dD4KICA8cmVjdCBjbGFzcz0id29vZCIgeD0iMTUwIiB5PSIyNTIiIHdpZHRoPSI3NCIgaGVpZ2h0PSIzMCIgcng9IjYiLz4KICA8dGV4dCBjbGFzcz0icyBhY2NlbnQiIHg9IjIzNiIgeT0iMjcyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIj5jcm9zcy1jaGVja3M8L3RleHQ+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjE1MCIgeT0iMzA0IiBmb250LXNpemU9IjEzIj5zdHJvbmdlcjwvdGV4dD4KICA8cGF0aCBjbGFzcz0ibGVhZC1zIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMjE2IDMwMCBINDUwIi8+CiAgPHRleHQgY2xhc3M9InMgbXV0ZWQiIHg9IjUyMCIgeT0iMzA0IiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0iZW5kIj53ZWFrZXI8L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTIxNiAzMDAgbDcgLTQgTTIxNiAzMDAgbDcgNCIvPgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00NTAgMzAwIGwtNyAtNCBNNDUwIDMwMCBsLTcgNCIvPgo8L3N2Zz4K" class="sb-fig sb-dark" aria-hidden="true" alt></p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">sbom</span>(proj, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(x)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; analysis</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─cli 3.6.5</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ ├─R 4.5.1</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ │ ├─methods 4.5.1</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ │ └─utils 4.5.1</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ └─utils 4.5.1 (see above)</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─jsonlite 2.0.0</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   └─methods 4.5.1 (see above)</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">sbom_issues</span>(x)[, <span class="fu">c</span>(<span class="st">&quot;severity&quot;</span>, <span class="st">&quot;code&quot;</span>, <span class="st">&quot;message&quot;</span>)])</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 14%">
+<col style="width: 77%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">severity</th>
+<th style="text-align: left;">code</th>
+<th style="text-align: left;">message</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">warning</td>
+<td style="text-align: left;">version-missing</td>
+<td style="text-align: left;">The project folder analysis is not a git repository, so it has no version.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">info</td>
+<td style="text-align: left;">no-sbom-author</td>
+<td style="text-align: left;">No author or organization was given for this SBOM, so only the tool that made it is recorded.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">info</td>
+<td style="text-align: left;">drift-not-checked</td>
+<td style="text-align: left;">No project library was found, so the installed packages were not compared with renv.lock.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">warning</td>
+<td style="text-align: left;">drift-extra</td>
+<td style="text-align: left;">xml2 is in the code but not in renv.lock.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The code scan found <code>{xml2}</code>, which the lockfile does not pin. The SBOM lists only what <code>renv.lock</code> pins, since a lockfile outranks the code, and an issue names <code>{xml2}</code> as used in the code but missing from the lockfile. Outside git the project has no version; inside a repository it is the current commit, read from <code>.git</code> without running git. The metadata lists every source read:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>x<span class="sc">$</span>metadata<span class="sc">$</span>inputs<span class="sc">$</span>kind</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;renv.lock&quot; &quot;code&quot;      &quot;library&quot;   &quot;library&quot;   &quot;library&quot;   &quot;library&quot;</span></span></code></pre></div>
+</div>
+<h2 id="read-an-renv-lockfile">Read an <code>{renv}</code> lockfile</h2>
+<p><code>sbom_renv()</code> reads a lockfile directly. Give it a <code>library</code> and it compares what is installed there with what is locked. A library is a folder of package folders, and <code>{sbom}</code> reads only their <code>DESCRIPTION</code> files. The <code>library</code> example holds <code>{cli}</code> 3.6.6, while the lockfile pins 3.6.5:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>lib <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;library&quot;</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>y <span class="ot">&lt;-</span> <span class="fu">sbom_renv</span>(<span class="fu">file.path</span>(proj, <span class="st">&quot;renv.lock&quot;</span>), <span class="at">library =</span> lib, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">sbom_issues</span>(y)[, <span class="fu">c</span>(<span class="st">&quot;code&quot;</span>, <span class="st">&quot;message&quot;</span>)])</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">code</th>
+<th style="text-align: left;">message</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">version-missing</td>
+<td style="text-align: left;">The project folder analysis is not a git repository, so it has no version.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">no-sbom-author</td>
+<td style="text-align: left;">No author or organization was given for this SBOM, so only the tool that made it is recorded.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">drift-version</td>
+<td style="text-align: left;">cli is 3.6.5 in renv.lock but 3.6.6 in the library.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">drift-missing</td>
+<td style="text-align: left;">jsonlite 2.0.0 is in renv.lock but not in the library.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Those <code>drift-</code> issues are the ones <code>summary()</code> gathers under “Drift”. The SBOM keeps the locked versions, and each <code>drift-</code> issue names a package whose installed version differs from the lockfile, or that is not installed.</p>
+<h2 id="read-a-posit-connect-manifest">Read a Posit Connect manifest</h2>
+<p><code>rsconnect::writeManifest()</code> leaves a <code>manifest.json</code> that pins the packages of deployed content. <code>sbom_rsconnect()</code> reads it, and lists each deployed file as a component with the MD5 checksum the manifest records. Here the analysis gets the manifest of its deployment, which pins a newer <code>{cli}</code>:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">invisible</span>(<span class="fu">file.copy</span>(<span class="fu">sbom_example</span>(<span class="st">&quot;analysis-manifest.json&quot;</span>), <span class="fu">file.path</span>(proj, <span class="st">&quot;manifest.json&quot;</span>)))</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>m <span class="ot">&lt;-</span> <span class="fu">sbom_rsconnect</span>(<span class="fu">file.path</span>(proj, <span class="st">&quot;manifest.json&quot;</span>), <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(m)</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; analysis</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─analysis.R</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─cli 3.6.6</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   ├─R 4.5.1</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   │ └─utils 4.5.1</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   └─utils 4.5.1 (see above)</span></span></code></pre></div>
+</div>
+<p>With both files in one folder, <code>sbom()</code> still builds from the lockfile and now records an issue for each package whose version differs between the deployment and the lockfile:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">sbom</span>(proj, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_issues</span>(x)<span class="sc">$</span>message[<span class="fu">startsWith</span>(<span class="fu">sbom_issues</span>(x)<span class="sc">$</span>code, <span class="st">&quot;drift-&quot;</span>)]</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;No project library was found, so the installed packages were not compared with renv.lock.&quot;</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [2] &quot;cli is 3.6.5 in renv.lock but 3.6.6 in manifest.json.&quot;                                    </span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [3] &quot;jsonlite 2.0.0 is in renv.lock but not in manifest.json.&quot;                                 </span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [4] &quot;xml2 is in the code but not in renv.lock.&quot;</span></span></code></pre></div>
+</div>
+<h2 id="describe-a-shiny-app">Describe a Shiny app</h2>
+<p>A Shiny app is described as an application, with the R packages it needs and the JavaScript and CSS it ships in its static folder. <code>sbom()</code> recognizes <code>{rhino}</code>, <code>{golem}</code>, <code>app.R</code> and <code>ui.R</code> with <code>server.R</code> layouts and hands them to <code>sbom_shiny()</code>, which you can also call yourself.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>app <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;shiny-app&quot;</span>)</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">list.files</span>(app, <span class="at">recursive =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] &quot;app.R&quot;                   &quot;www/jquery-3.7.1.min.js&quot;</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="fu">readLines</span>(<span class="fu">file.path</span>(app, <span class="st">&quot;app.R&quot;</span>)))</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; library(shiny)</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ui &lt;- fluidPage(tags$script(src = &#39;jquery-3.7.1.min.js&#39;))</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; shinyApp(ui, function(input, output) {})</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>s <span class="ot">&lt;-</span> <span class="fu">sbom_shiny</span>(app, <span class="at">lib =</span> <span class="fu">character</span>(), <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(s)</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; shiny-app</span></span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─jquery 3.7.1 (embedded)</span></span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─shiny</span></span></code></pre></div>
+</div>
+<p>jQuery was recognized by its file name and dated by its header comment. A file that matches none of <code>{sbom}</code>’s rules is left out of the SBOM. <code>lib = character()</code> hands the code scan an empty library, so this page does not depend on whether you have <code>{shiny}</code> installed: it shows up with an unknown version and an issue. Leave <code>lib</code> alone in real use.</p>
+<p>By default no app code runs. <code>evaluate_ui = TRUE</code> runs it (the whole of <code>app.R</code>, or <code>ui.R</code>) in a separate R process, stopped after 60 seconds, to find the HTML dependencies the UI holds. It needs <code>{htmltools}</code>, and misses anything that <code>renderUI()</code> or other server code adds later.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_shiny</span>(app, <span class="at">evaluate_ui =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
+</div>
+<h2 id="read-a-nix-file-written-by-rix">Read a Nix file written by <code>{rix}</code></h2>
+<p><code>sbom_nix()</code> reads a <code>default.nix</code> written by the <code>{rix}</code> package. Without Nix, or with <code>nix = FALSE</code>, it reads the file as text and runs nothing:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>nixproj <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;nix-project&quot;</span>)</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="fu">readLines</span>(<span class="fu">file.path</span>(nixproj, <span class="st">&quot;default.nix&quot;</span>)))</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # This file was generated by the {rix} R package v0.18.6 on 2026-11-05</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; # &gt;rix(r_ver = &quot;4.4.1&quot;)</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; let</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  pkgs = import (fetchTarball &quot;https://github.com/rstats-on-nix/nixpkgs/archive/2024-10-01.tar.gz&quot;) {};</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  rpkgs = builtins.attrValues { inherit (pkgs.rPackages) cli jsonlite; };</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;  system_packages = builtins.attrValues { inherit (pkgs) R glibcLocales; };</span></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; in pkgs.mkShell { buildInputs = [ rpkgs system_packages ]; }</span></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">sbom_nix</span>(<span class="fu">file.path</span>(nixproj, <span class="st">&quot;default.nix&quot;</span>), <span class="at">nix =</span> <span class="cn">FALSE</span>, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts)</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(n)</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; nix-project</span></span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─cli</span></span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─glibcLocales</span></span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─jsonlite</span></span></code></pre></div>
+</div>
+<p>The file names packages but not their versions; those live in the nixpkgs snapshot it pins, and an issue records that they are missing. <code>snapshot</code> looks them up in a CRAN <code>PACKAGES</code> file: a local path, a URL, or <code>&quot;ppm&quot;</code> for the Posit Package Manager snapshot of the pinned date. A local file needs no network, and the examples include one for this <code>default.nix</code>:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>packages <span class="ot">&lt;-</span> <span class="fu">sbom_example</span>(<span class="st">&quot;PACKAGES&quot;</span>)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="fu">readLines</span>(packages))</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Package: cli</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Version: 3.6.3</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Package: jsonlite</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Version: 1.8.9</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">sbom_nix</span>(<span class="fu">file.path</span>(nixproj, <span class="st">&quot;default.nix&quot;</span>), <span class="at">nix =</span> <span class="cn">FALSE</span>, <span class="at">system =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">timestamp =</span> ts, <span class="at">snapshot =</span> packages)</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(n)</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; nix-project</span></span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─cli 3.6.3</span></span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─glibcLocales</span></span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─jsonlite 1.8.9</span></span></code></pre></div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Downloads the CRAN snapshot for 2024-10-01 from Posit Package Manager.</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_nix</span>(<span class="st">&quot;default.nix&quot;</span>, <span class="at">nix =</span> <span class="cn">FALSE</span>, <span class="at">snapshot =</span> <span class="st">&quot;ppm&quot;</span>)</span></code></pre></div>
+</div>
+<p>With Nix installed, <code>sbom_nix()</code> reads the built environment from the Nix store instead, with real versions and the system libraries. <strong>Nix mode is experimental</strong>: it is built on the output formats documented for Nix 2.18 and later, and tested against recorded output rather than a Nix installation. It runs <code>nix-instantiate</code>, which may download nixpkgs. Build the environment with <code>nix-shell</code> or <code>nix-build</code> first, or <code>{sbom}</code> falls back to reading the file as text and adds the issue <code>nix-not-built</code>.</p>
+<h2 id="describe-a-whole-library">Describe a whole library</h2>
+<p><code>sbom_installed()</code> describes the packages in a library, or a chosen few and their dependencies. On the example library from earlier:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(<span class="fu">sbom_installed</span>(<span class="at">lib =</span> lib, <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts))</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; R library</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─cli 3.6.6</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   ├─R (&gt;= 3.4)</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   │ └─utils</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   └─utils (see above)</span></span></code></pre></div>
+</div>
+<p>R appears as <code>R (&gt;= 3.4)</code> because <code>{sbom}</code> cannot tell which R a library other than the current search path serves. It records the highest minimum the packages state, with <code>version_is</code> set to <code>&quot;minimum&quot;</code> in <code>sbom_components()</code>. With no arguments, <code>sbom_installed()</code> lists every package in <code>.libPaths()</code>, which on a machine with many packages installed runs to hundreds of components.</p>
+<h2 id="combine-projects-into-one-sbom">Combine projects into one SBOM</h2>
+<p>Some reviews want one document for a whole system: the analysis, the dashboard that shows its results and the in-house package both use. Give <code>sbom()</code> several paths and a <code>name</code> for the whole. It builds an SBOM for each path, folders and single files alike, and puts them under one new root:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>suite <span class="ot">&lt;-</span> <span class="fu">sbom</span>(</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">c</span>(proj, app, <span class="fu">file.path</span>(<span class="fu">sbom_example</span>(<span class="st">&quot;study&quot;</span>), <span class="st">&quot;renv.lock&quot;</span>)),</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">name =</span> <span class="st">&quot;research&quot;</span>, <span class="at">version =</span> <span class="st">&quot;2026.1&quot;</span>,</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">system =</span> <span class="cn">FALSE</span>, <span class="at">timestamp =</span> ts, <span class="at">lib =</span> <span class="fu">character</span>()</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(suite, <span class="at">max_depth =</span> <span class="dv">2</span>)</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; research 2026.1</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─analysis</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ ├─cli 3.6.5</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ └─jsonlite 2.0.0</span></span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; ├─shiny-app</span></span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ ├─jquery 3.7.1 (embedded)</span></span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; │ └─shiny</span></span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; └─study</span></span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;   └─inhouse 0.3.0</span></span></code></pre></div>
+</div>
+<p>A package that two projects share is listed once, and a package locked at two versions is listed at both. <code>combine_sbom()</code> does the same for SBOMs you already have, including ones read with <code>read_sbom()</code>. The author, overrides and advisories you pass apply to the combined SBOM as a whole.</p>
+<h2 id="find-system-libraries">Find system libraries</h2>
+<p>Many R packages need system libraries: <code>{xml2}</code> needs libxml2, <code>{curl}</code> needs libcurl. With <code>system = TRUE</code>, the default everywhere, <code>{sbom}</code> records two kinds of evidence. It maps each package’s <code>SystemRequirements</code> to system libraries with <code>{pak}</code>’s rules, when <code>{pak}</code> is installed, using the rules <code>{pak}</code> has on disk with their update turned off. And for installed packages with compiled code, it reads which shared libraries the binary links, with <code>otool</code> on macOS or <code>ldd</code> on Linux, and asks <code>dpkg</code> or <code>rpm</code> which system package owns each one.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>z <span class="ot">&lt;-</span> <span class="fu">sbom_installed</span>(<span class="st">&quot;xml2&quot;</span>)</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sbom_tree</span>(z)</span></code></pre></div>
+</div>
+<p>On the Mac this guide was written on, that lists libxml2 as declared and the libraries the <code>{xml2}</code> binary links as observed, with an issue noting that <code>{xml2}</code> declares libxml2 but does not link it dynamically, so it may carry its own copy. Results like these depend on the machine, which is why the rest of this page uses <code>system = FALSE</code>. A machine without <code>otool</code>, <code>ldd</code> or <code>{pak}</code> still gets an SBOM, with an issue naming what was not checked.</p>
+<h2 id="control-network-access">Control network access</h2>
+<p>Building an SBOM is offline unless you ask otherwise. The exceptions:</p>
+<ul>
+<li><code>advisories = TRUE</code> downloads OSV’s advisory data (see the <a href="compliance.html">compliance guide</a>).</li>
+<li><code>snapshot</code> in <code>sbom_nix()</code>, or in <code>sbom()</code> for a folder with a <code>default.nix</code>, given as <code>&quot;ppm&quot;</code> or a URL.</li>
+<li>Nix mode, where <code>nix-instantiate</code> may download nixpkgs. Pass <code>nix = FALSE</code> to rule it out.</li>
+</ul>
+<p>Everything else runs offline, including <code>{pak}</code>’s rules, the lockfile reader and the code scan.</p>
+<p><img role="img" aria-label="Inside your machine, always: reading files, building the SBOM, writing every format, validating with bundled schemas and matching OSV advisories. Outside, only when you ask: OSV&#39;s advisory export with advisories = TRUE, api.osv.dev for CVSS ratings with public ids only, Posit Package Manager with snapshot = ppm, and nixpkgs in Nix mode." src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPkV2ZXJ5dGhpbmcgc2JvbSBkb2VzIHJ1bnMgb24geW91ciBtYWNoaW5lLCB1bmxlc3MgeW91IGFzayBmb3Igb25lIG9mIGZvdXIgdGhpbmdzPC90aXRsZT4KICA8ZGVzYyBpZD0iZCI+SW5zaWRlIHlvdXIgbWFjaGluZTogcmVhZGluZyBERVNDUklQVElPTiBmaWxlcywgbG9ja2ZpbGVzIGFuZCBtYW5pZmVzdHMsIGJ1aWxkaW5nIHRoZSBTQk9NLCB3cml0aW5nIGV2ZXJ5IGZvcm1hdCwgdmFsaWRhdGluZyBhZ2FpbnN0IGJ1bmRsZWQgc2NoZW1hcywgYW5kIG1hdGNoaW5nIE9TViBhZHZpc29yaWVzLiBPdXRzaWRlLCByZWFjaGVkIG9ubHkgd2hlbiBhc2tlZDogT1NWJiN4Mjc7cyBhZHZpc29yeSBleHBvcnQgd2l0aCBhZHZpc29yaWVzID0gVFJVRSwgYXBpLm9zdi5kZXYgZm9yIENWU1MgcmF0aW5ncywgc2VudCBvbmx5IHB1YmxpYyBpZHMsIFBvc2l0IFBhY2thZ2UgTWFuYWdlciB3aXRoIHNuYXBzaG90ID0gJnF1b3Q7cHBtJnF1b3Q7LCBhbmQgbml4cGtncyBpbiBOaXggbW9kZS48L2Rlc2M+CiAgPHN0eWxlPi5ze2ZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLCJTZWdvZSBVSSIsUm9ib3RvLCJIZWx2ZXRpY2EgTmV1ZSIsQXJpYWwsc2Fucy1zZXJpZn0uY3tmb250LWZhbWlseToiRElOIENvbmRlbnNlZCIsIkJhcmxvdyBDb25kZW5zZWQiLCJSb2JvdG8gQ29uZGVuc2VkIiwiQXJpYWwgTmFycm93IixzeXN0ZW0tdWksc2Fucy1zZXJpZn0ubXtmb250LWZhbWlseTp1aS1tb25vc3BhY2UsU0ZNb25vLVJlZ3VsYXIsIlNGIE1vbm8iLE1lbmxvLENvbnNvbGFzLCJMaWJlcmF0aW9uIE1vbm8iLG1vbm9zcGFjZX0uY2FyZHtmaWxsOiNGQkY2RUN9LmNvZGV7ZmlsbDojRjJFOEQ1fS5pbmt7ZmlsbDojMkUyMjE4fS5ib2R5e2ZpbGw6IzRGNDAzMH0ubXV0ZWR7ZmlsbDojN0Q2QjU1fS5mYWludHtmaWxsOiNBMzkyN0F9LndhbHtmaWxsOiM0QTMyMTh9Lm9ud2Fse2ZpbGw6I0Y2RUJEM30ub253YWxte2ZpbGw6I0NEQjg5OH0ud2FsY2FyZHtmaWxsOiM1QzQxMjZ9Lndvb2R7ZmlsbDojQ0RBNTZDfS53b29kc29mdHtmaWxsOiNFRURGQzJ9LmFjY2VudHtmaWxsOiM5QTVBMjJ9Lm9uYWNjZW50e2ZpbGw6I0ZGRjhFQ30uZm57ZmlsbDojOEE0NjEwfS5zdHJ7ZmlsbDojNEU2QjM1fS5jb217ZmlsbDojOUE4QTcyfS5rZXl7ZmlsbDojNkI0QTJBfS5va3tmaWxsOiMzRjdENEV9Lm9rc29mdHtmaWxsOiNEREVCREF9Lndhcm57ZmlsbDojQTA2NDBGfS53YXJuc29mdHtmaWxsOiNGNkU2QzZ9LmZvbGRlcntmaWxsOiNDOTk2M0Z9LndhbGZue2ZpbGw6I0YyQzI3RX0ud2Fsb2t7ZmlsbDojOEZDQjlCfS5ldjF7ZmlsbDojOUE1QTIyfS5ldjJ7ZmlsbDojM0Y3RDRFfS5ldjN7ZmlsbDojM0U2Rjg2fS5lcnJ7ZmlsbDojQTgzMjJBfS5lcnJzb2Z0e2ZpbGw6I0YzREFEM30uc2xhdHtmaWxsOiNDMjlBNjF9LnNsYXRkYXJre2ZpbGw6I0IwODg1MH0uY3JhdGV7ZmlsbDojQ0RBNTZDfS5vbmNyYXRle2ZpbGw6IzRBMzIxOH0ub253b29ke2ZpbGw6IzNCMjgxNH0uZWRnZS1ze3N0cm9rZTojRTZEOEJFO2ZpbGw6bm9uZX0ucmFpbC1ze3N0cm9rZTojQ0RCODk4O2ZpbGw6bm9uZX0ud2FscmFpbC1ze3N0cm9rZTojN0E1QTM4O2ZpbGw6bm9uZX0uZmlsZS1ze3N0cm9rZTojQTM5MjdBO2ZpbGw6bm9uZX0uYXJyb3ctc3tzdHJva2U6IzlBNUEyMjtmaWxsOm5vbmV9Lm9uYWNjZW50LXN7c3Ryb2tlOiNGRkY4RUM7ZmlsbDpub25lfS53YWxjaGVjay1ze3N0cm9rZTojMkUyMjE4O2ZpbGw6bm9uZX0uc2VhbS1ze3N0cm9rZTojQjA4ODUwO2ZpbGw6bm9uZX0ud2FsLXN7c3Ryb2tlOiM0QTMyMTg7ZmlsbDpub25lfS5pbmstc3tzdHJva2U6IzJFMjIxODtmaWxsOm5vbmV9LmxlYWQtc3tzdHJva2U6I0I5QTQ4NjtmaWxsOm5vbmV9LmNyYXRlZnItc3tzdHJva2U6IzRBMzIxODtmaWxsOm5vbmV9PC9zdHlsZT4KICA8cmVjdCBjbGFzcz0iY2FyZCBlZGdlLXMiIHN0cm9rZS13aWR0aD0iMSIgeD0iMTYiIHk9IjE2IiB3aWR0aD0iMzUyIiBoZWlnaHQ9IjI5OCIgcng9IjE0Ii8+CiAgPHRleHQgY2xhc3M9ImMgaW5rIiB4PSIzOCIgeT0iNTYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPllvdXIgbWFjaGluZTwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBtdXRlZCIgeD0iMzgiIHk9Ijc4IiBmb250LXNpemU9IjE0Ij5hbHdheXM8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0Ni41IiBjeT0iMTA3LjUiIHI9IjguNSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDIuOSAxMDcuNyBsMi43IDIuNyBsNC45IC01LjYiLz4KICA8dGV4dCBjbGFzcz0icyBib2R5IiB4PSI2NiIgeT0iMTEyIiBmb250LXNpemU9IjE0LjUiPlJlYWQgREVTQ1JJUFRJT04gZmlsZXMsIGxvY2tmaWxlczwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjQ2LjUiIGN5PSIxNDUuNSIgcj0iOC41Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00Mi45IDE0NS43IGwyLjcgMi43IGw0LjkgLTUuNiIvPgogIDx0ZXh0IGNsYXNzPSJzIGJvZHkiIHg9IjY2IiB5PSIxNTAiIGZvbnQtc2l6ZT0iMTQuNSI+QnVpbGQgdGhlIFNCT008L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0Ni41IiBjeT0iMTgzLjUiIHI9IjguNSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDIuOSAxODMuNyBsMi43IDIuNyBsNC45IC01LjYiLz4KICA8dGV4dCBjbGFzcz0icyBib2R5IiB4PSI2NiIgeT0iMTg4IiBmb250LXNpemU9IjE0LjUiPldyaXRlIGV2ZXJ5IGZvcm1hdDwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjQ2LjUiIGN5PSIyMjEuNSIgcj0iOC41Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00Mi45IDIyMS43IGwyLjcgMi43IGw0LjkgLTUuNiIvPgogIDx0ZXh0IGNsYXNzPSJzIGJvZHkiIHg9IjY2IiB5PSIyMjYiIGZvbnQtc2l6ZT0iMTQuNSI+VmFsaWRhdGUgd2l0aCBidW5kbGVkIHNjaGVtYXM8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0Ni41IiBjeT0iMjU5LjUiIHI9IjguNSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDIuOSAyNTkuNyBsMi43IDIuNyBsNC45IC01LjYiLz4KICA8dGV4dCBjbGFzcz0icyBib2R5IiB4PSI2NiIgeT0iMjY0IiBmb250LXNpemU9IjE0LjUiPk1hdGNoIE9TViBhZHZpc29yaWVzPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjIGluayIgeD0iNDQ4IiB5PSI1NiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCI+T25seSB3aGVuIHlvdSBhc2s8L3RleHQ+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjQ0OCIgeT0iNzgiIHdpZHRoPSIyNTYiIGhlaWdodD0iNTAiIHJ4PSI5Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSI0NjQiIHk9Ijk5IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiPk9TViBhZHZpc29yeSBleHBvcnQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZm4iIHg9IjQ2NCIgeT0iMTE4IiBmb250LXNpemU9IjEzIj5hZHZpc29yaWVzID0gVFJVRTwvdGV4dD4KICA8cGF0aCBjbGFzcz0ibGVhZC1zIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iNSA0IiBkPSJNMzY4IDEwMyBINDQ4Ii8+CiAgPGNpcmNsZSBjbGFzcz0iYWNjZW50IiBjeD0iMzY4IiBjeT0iMTAzIiByPSIzLjUiLz4KICA8cmVjdCBjbGFzcz0iY29kZSIgeD0iNDQ4IiB5PSIxMzgiIHdpZHRoPSIyNTYiIGhlaWdodD0iNTAiIHJ4PSI5Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSI0NjQiIHk9IjE1OSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIj5hcGkub3N2LmRldjwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmbiIgeD0iNDY0IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMiPkNWU1MgcmF0aW5ncywgcHVibGljIGlkcyBvbmx5PC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSI1IDQiIGQ9Ik0zNjggMTYzIEg0NDgiLz4KICA8Y2lyY2xlIGNsYXNzPSJhY2NlbnQiIGN4PSIzNjgiIGN5PSIxNjMiIHI9IjMuNSIvPgogIDxyZWN0IGNsYXNzPSJjb2RlIiB4PSI0NDgiIHk9IjE5OCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSI1MCIgcng9IjkiLz4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjQ2NCIgeT0iMjE5IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiPlBvc2l0IFBhY2thZ2UgTWFuYWdlcjwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmbiIgeD0iNDY0IiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTMiPnNuYXBzaG90ID0gInBwbSI8L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIgZD0iTTM2OCAyMjMgSDQ0OCIvPgogIDxjaXJjbGUgY2xhc3M9ImFjY2VudCIgY3g9IjM2OCIgY3k9IjIyMyIgcj0iMy41Ii8+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjQ0OCIgeT0iMjU4IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjUwIiByeD0iOSIvPgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iNDY0IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCI+bml4cGtnczwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmbiIgeD0iNDY0IiB5PSIyOTgiIGZvbnQtc2l6ZT0iMTMiPk5peCBtb2RlPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSI1IDQiIGQ9Ik0zNjggMjgzIEg0NDgiLz4KICA8Y2lyY2xlIGNsYXNzPSJhY2NlbnQiIGN4PSIzNjgiIGN5PSIyODMiIHI9IjMuNSIvPgo8L3N2Zz4K" class="sb-fig sb-light" alt="Inside your machine, always: reading files, building the SBOM, writing every format, validating with bundled schemas and matching OSV advisories. Outside, only when you ask: OSV&#39;s advisory export with advisories = TRUE, api.osv.dev for CVSS ratings with public ids only, Posit Package Manager with snapshot = ppm, and nixpkgs in Nix mode."> <img role="img" aria-label src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCBkIj4KICA8dGl0bGUgaWQ9InQiPkV2ZXJ5dGhpbmcgc2JvbSBkb2VzIHJ1bnMgb24geW91ciBtYWNoaW5lLCB1bmxlc3MgeW91IGFzayBmb3Igb25lIG9mIGZvdXIgdGhpbmdzPC90aXRsZT4KICA8ZGVzYyBpZD0iZCI+SW5zaWRlIHlvdXIgbWFjaGluZTogcmVhZGluZyBERVNDUklQVElPTiBmaWxlcywgbG9ja2ZpbGVzIGFuZCBtYW5pZmVzdHMsIGJ1aWxkaW5nIHRoZSBTQk9NLCB3cml0aW5nIGV2ZXJ5IGZvcm1hdCwgdmFsaWRhdGluZyBhZ2FpbnN0IGJ1bmRsZWQgc2NoZW1hcywgYW5kIG1hdGNoaW5nIE9TViBhZHZpc29yaWVzLiBPdXRzaWRlLCByZWFjaGVkIG9ubHkgd2hlbiBhc2tlZDogT1NWJiN4Mjc7cyBhZHZpc29yeSBleHBvcnQgd2l0aCBhZHZpc29yaWVzID0gVFJVRSwgYXBpLm9zdi5kZXYgZm9yIENWU1MgcmF0aW5ncywgc2VudCBvbmx5IHB1YmxpYyBpZHMsIFBvc2l0IFBhY2thZ2UgTWFuYWdlciB3aXRoIHNuYXBzaG90ID0gJnF1b3Q7cHBtJnF1b3Q7LCBhbmQgbml4cGtncyBpbiBOaXggbW9kZS48L2Rlc2M+CiAgPHN0eWxlPi5ze2ZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLCJTZWdvZSBVSSIsUm9ib3RvLCJIZWx2ZXRpY2EgTmV1ZSIsQXJpYWwsc2Fucy1zZXJpZn0uY3tmb250LWZhbWlseToiRElOIENvbmRlbnNlZCIsIkJhcmxvdyBDb25kZW5zZWQiLCJSb2JvdG8gQ29uZGVuc2VkIiwiQXJpYWwgTmFycm93IixzeXN0ZW0tdWksc2Fucy1zZXJpZn0ubXtmb250LWZhbWlseTp1aS1tb25vc3BhY2UsU0ZNb25vLVJlZ3VsYXIsIlNGIE1vbm8iLE1lbmxvLENvbnNvbGFzLCJMaWJlcmF0aW9uIE1vbm8iLG1vbm9zcGFjZX0uY2FyZHtmaWxsOiMyNDFCMTN9LmNvZGV7ZmlsbDojMkUyNDFBfS5pbmt7ZmlsbDojRjJFNkNGfS5ib2R5e2ZpbGw6I0Q4QzhBQ30ubXV0ZWR7ZmlsbDojQTg5NTdBfS5mYWludHtmaWxsOiM3RjZFNTh9LndhbHtmaWxsOiNFOUQ4Qjh9Lm9ud2Fse2ZpbGw6IzJFMjIxOH0ub253YWxte2ZpbGw6IzZFNUE0Mn0ud2FsY2FyZHtmaWxsOiNEQ0M2QTB9Lndvb2R7ZmlsbDojQ0RBNTZDfS53b29kc29mdHtmaWxsOiMzRjMwMjJ9LmFjY2VudHtmaWxsOiNFM0FBNjh9Lm9uYWNjZW50e2ZpbGw6IzI0MUIxM30uZm57ZmlsbDojRURCNDZDfS5zdHJ7ZmlsbDojQTlDOThBfS5jb217ZmlsbDojOEM3QTYyfS5rZXl7ZmlsbDojRDlCODhGfS5va3tmaWxsOiM4NkM5OTR9Lm9rc29mdHtmaWxsOiMyMDM1MkF9Lndhcm57ZmlsbDojRThCMDRCfS53YXJuc29mdHtmaWxsOiMzQjJDMTJ9LmZvbGRlcntmaWxsOiNEOUE0NDF9LndhbGZue2ZpbGw6IzhBNDYxMH0ud2Fsb2t7ZmlsbDojM0Y3RDRFfS5ldjF7ZmlsbDojRTNBQTY4fS5ldjJ7ZmlsbDojODZDOTk0fS5ldjN7ZmlsbDojOERCQkQzfS5lcnJ7ZmlsbDojRTU3MzVGfS5lcnJzb2Z0e2ZpbGw6IzNBMUUxOH0uc2xhdHtmaWxsOiM2QTRDMkN9LnNsYXRkYXJre2ZpbGw6IzRBMzMxRH0uY3JhdGV7ZmlsbDojNUEzRjI1fS5vbmNyYXRle2ZpbGw6I0YyRTRDNn0ub253b29ke2ZpbGw6IzJFMjIxOH0uZWRnZS1ze3N0cm9rZTojM0QyRjIyO2ZpbGw6bm9uZX0ucmFpbC1ze3N0cm9rZTojNUE0NjMwO2ZpbGw6bm9uZX0ud2FscmFpbC1ze3N0cm9rZTojQjQ5QTc0O2ZpbGw6bm9uZX0uZmlsZS1ze3N0cm9rZTojN0Y2RTU4O2ZpbGw6bm9uZX0uYXJyb3ctc3tzdHJva2U6I0UzQUE2ODtmaWxsOm5vbmV9Lm9uYWNjZW50LXN7c3Ryb2tlOiMyNDFCMTM7ZmlsbDpub25lfS53YWxjaGVjay1ze3N0cm9rZTojRjZFQkQzO2ZpbGw6bm9uZX0uc2VhbS1ze3N0cm9rZTojNEUzODIwO2ZpbGw6bm9uZX0ud2FsLXN7c3Ryb2tlOiNEMkFFNzg7ZmlsbDpub25lfS5pbmstc3tzdHJva2U6I0YyRTZDRjtmaWxsOm5vbmV9LmxlYWQtc3tzdHJva2U6IzZFNUE0MjtmaWxsOm5vbmV9LmNyYXRlZnItc3tzdHJva2U6I0QyQUU3ODtmaWxsOm5vbmV9PC9zdHlsZT4KICA8cmVjdCBjbGFzcz0iY2FyZCBlZGdlLXMiIHN0cm9rZS13aWR0aD0iMSIgeD0iMTYiIHk9IjE2IiB3aWR0aD0iMzUyIiBoZWlnaHQ9IjI5OCIgcng9IjE0Ii8+CiAgPHRleHQgY2xhc3M9ImMgaW5rIiB4PSIzOCIgeT0iNTYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPllvdXIgbWFjaGluZTwvdGV4dD4KICA8dGV4dCBjbGFzcz0icyBtdXRlZCIgeD0iMzgiIHk9Ijc4IiBmb250LXNpemU9IjE0Ij5hbHdheXM8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0Ni41IiBjeT0iMTA3LjUiIHI9IjguNSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDIuOSAxMDcuNyBsMi43IDIuNyBsNC45IC01LjYiLz4KICA8dGV4dCBjbGFzcz0icyBib2R5IiB4PSI2NiIgeT0iMTEyIiBmb250LXNpemU9IjE0LjUiPlJlYWQgREVTQ1JJUFRJT04gZmlsZXMsIGxvY2tmaWxlczwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjQ2LjUiIGN5PSIxNDUuNSIgcj0iOC41Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00Mi45IDE0NS43IGwyLjcgMi43IGw0LjkgLTUuNiIvPgogIDx0ZXh0IGNsYXNzPSJzIGJvZHkiIHg9IjY2IiB5PSIxNTAiIGZvbnQtc2l6ZT0iMTQuNSI+QnVpbGQgdGhlIFNCT008L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0Ni41IiBjeT0iMTgzLjUiIHI9IjguNSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDIuOSAxODMuNyBsMi43IDIuNyBsNC45IC01LjYiLz4KICA8dGV4dCBjbGFzcz0icyBib2R5IiB4PSI2NiIgeT0iMTg4IiBmb250LXNpemU9IjE0LjUiPldyaXRlIGV2ZXJ5IGZvcm1hdDwvdGV4dD4KICA8Y2lyY2xlIGNsYXNzPSJvayIgY3g9IjQ2LjUiIGN5PSIyMjEuNSIgcj0iOC41Ii8+CiAgPHBhdGggY2xhc3M9Im9uYWNjZW50LXMiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiIGQ9Ik00Mi45IDIyMS43IGwyLjcgMi43IGw0LjkgLTUuNiIvPgogIDx0ZXh0IGNsYXNzPSJzIGJvZHkiIHg9IjY2IiB5PSIyMjYiIGZvbnQtc2l6ZT0iMTQuNSI+VmFsaWRhdGUgd2l0aCBidW5kbGVkIHNjaGVtYXM8L3RleHQ+CiAgPGNpcmNsZSBjbGFzcz0ib2siIGN4PSI0Ni41IiBjeT0iMjU5LjUiIHI9IjguNSIvPgogIDxwYXRoIGNsYXNzPSJvbmFjY2VudC1zIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIiBkPSJNNDIuOSAyNTkuNyBsMi43IDIuNyBsNC45IC01LjYiLz4KICA8dGV4dCBjbGFzcz0icyBib2R5IiB4PSI2NiIgeT0iMjY0IiBmb250LXNpemU9IjE0LjUiPk1hdGNoIE9TViBhZHZpc29yaWVzPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjIGluayIgeD0iNDQ4IiB5PSI1NiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCI+T25seSB3aGVuIHlvdSBhc2s8L3RleHQ+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjQ0OCIgeT0iNzgiIHdpZHRoPSIyNTYiIGhlaWdodD0iNTAiIHJ4PSI5Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSI0NjQiIHk9Ijk5IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiPk9TViBhZHZpc29yeSBleHBvcnQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9Im0gZm4iIHg9IjQ2NCIgeT0iMTE4IiBmb250LXNpemU9IjEzIj5hZHZpc29yaWVzID0gVFJVRTwvdGV4dD4KICA8cGF0aCBjbGFzcz0ibGVhZC1zIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iNSA0IiBkPSJNMzY4IDEwMyBINDQ4Ii8+CiAgPGNpcmNsZSBjbGFzcz0iYWNjZW50IiBjeD0iMzY4IiBjeT0iMTAzIiByPSIzLjUiLz4KICA8cmVjdCBjbGFzcz0iY29kZSIgeD0iNDQ4IiB5PSIxMzgiIHdpZHRoPSIyNTYiIGhlaWdodD0iNTAiIHJ4PSI5Ii8+CiAgPHRleHQgY2xhc3M9InMgaW5rIiB4PSI0NjQiIHk9IjE1OSIgZm9udC1zaXplPSIxNC41IiBmb250LXdlaWdodD0iNzAwIj5hcGkub3N2LmRldjwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmbiIgeD0iNDY0IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTMiPkNWU1MgcmF0aW5ncywgcHVibGljIGlkcyBvbmx5PC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSI1IDQiIGQ9Ik0zNjggMTYzIEg0NDgiLz4KICA8Y2lyY2xlIGNsYXNzPSJhY2NlbnQiIGN4PSIzNjgiIGN5PSIxNjMiIHI9IjMuNSIvPgogIDxyZWN0IGNsYXNzPSJjb2RlIiB4PSI0NDgiIHk9IjE5OCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSI1MCIgcng9IjkiLz4KICA8dGV4dCBjbGFzcz0icyBpbmsiIHg9IjQ2NCIgeT0iMjE5IiBmb250LXNpemU9IjE0LjUiIGZvbnQtd2VpZ2h0PSI3MDAiPlBvc2l0IFBhY2thZ2UgTWFuYWdlcjwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmbiIgeD0iNDY0IiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTMiPnNuYXBzaG90ID0gInBwbSI8L3RleHQ+CiAgPHBhdGggY2xhc3M9ImxlYWQtcyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIgZD0iTTM2OCAyMjMgSDQ0OCIvPgogIDxjaXJjbGUgY2xhc3M9ImFjY2VudCIgY3g9IjM2OCIgY3k9IjIyMyIgcj0iMy41Ii8+CiAgPHJlY3QgY2xhc3M9ImNvZGUiIHg9IjQ0OCIgeT0iMjU4IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjUwIiByeD0iOSIvPgogIDx0ZXh0IGNsYXNzPSJzIGluayIgeD0iNDY0IiB5PSIyNzkiIGZvbnQtc2l6ZT0iMTQuNSIgZm9udC13ZWlnaHQ9IjcwMCI+bml4cGtnczwvdGV4dD4KICA8dGV4dCBjbGFzcz0ibSBmbiIgeD0iNDY0IiB5PSIyOTgiIGZvbnQtc2l6ZT0iMTMiPk5peCBtb2RlPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsZWFkLXMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSI1IDQiIGQ9Ik0zNjggMjgzIEg0NDgiLz4KICA8Y2lyY2xlIGNsYXNzPSJhY2NlbnQiIGN4PSIzNjgiIGN5PSIyODMiIHI9IjMuNSIvPgo8L3N2Zz4K" class="sb-fig sb-dark" aria-hidden="true" alt></p>
+
+
+
+
+
+</body></html>
