@@ -8,7 +8,7 @@ write_sbom(x, out, format = "all")
 
 ## -----------------------------------------------------------------------------
 mystery <- file.path(tempdir(), "sbom-final-v2.txt")
-file.copy(file.path(out, "sbom-0.1.0.spdx"), mystery)
+file.copy(file.path(out, "sbom-0.1.1.spdx"), mystery)
 y <- read_sbom(mystery)
 y
 y$metadata$notes[1]
@@ -44,17 +44,17 @@ knitr::kable(data.frame(file = basename(files), status = unname(status)))
 
 
 ## -----------------------------------------------------------------------------
-validate_sbom(file.path(out, "sbom-0.1.0.cdx.json"))
+validate_sbom(file.path(out, "sbom-0.1.1.cdx.json"))
 
 
 ## -----------------------------------------------------------------------------
-validate_sbom(file.path(out, "sbom-0.1.0.swidtag"))
+validate_sbom(file.path(out, "sbom-0.1.1.swidtag"))
 
 
 ## -----------------------------------------------------------------------------
 #| eval: false
 # old <- options(sbom.swid_xsd = "path/to/schema.xsd")
-# validate_sbom("sbom-0.1.0.swidtag")
+# validate_sbom("sbom-0.1.1.swidtag")
 # options(old)
 
 
